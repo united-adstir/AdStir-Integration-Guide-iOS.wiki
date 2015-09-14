@@ -38,7 +38,6 @@ AdStir CPCでは、システムとしてSSLに対応しているネットワー�
         ver     : "4.0",
         app_id  : "MEDIA-9876abcd", // 適切なパラメータに変更してください
         ad_spot : 99,               // 適切なパラメータに変更してください
-        floating: true,
         center  : false,
         secure  : true,             // このパラメータを追加する
     };
