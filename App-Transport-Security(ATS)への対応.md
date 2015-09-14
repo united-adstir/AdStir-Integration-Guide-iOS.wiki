@@ -24,9 +24,26 @@ AdStir CPCでは、システムとしてSSLに対応しているネットワー�
 
 ただし、万が一非対応の広告タグが配信され、広告が正常に表示できなかった場合などには、AdStirの広告在庫検知機能により、自動的にAdStir CPCの広告が配信されますので、収益機会の損失を抑えることができます。
 
-## 独自にWebViewを利用して広告を掲載する場合の対応方法
+## WebViewへの掲載方法
 
-独自にWebViewを
+独自にWebViewを作成して掲載する場合、下記のいずれかに対応する必要があります。
+* 掲載するページがhttpsであること
+より正確には、JavaScriptで`window.location.protocol`を評価した結果が`"http:"`の文字列となること
+* 呼び出しパラメータのadstir_vars.secureにtrueが設定されていること
+
+具体的には、下記のような記述になっていれば、ATSに対応が可能です。
+
+    <script type="text/javascript">
+    var adstir_vars = {
+        ver     : "4.0",
+        app_id  : "MEDIA-9876abcd", // 適切なパラメータに変更してください
+        ad_spot : 99,               // 適切なパラメータに変更してください
+        floating: true,
+        center  : false,
+        secure  : true,             // このパラメータを追加する
+    };
+    </script>
+    <script type="text/javascript" src="https://js.ad-stir.com/js/adstir.js?20130527"></script>
 
 ## メディエーションSDKを利用する場合
 
