@@ -1,7 +1,6 @@
 # App Transport Security(ATS)への対応
 
-AdStirのSDKは、近日リリース予定のv2.5.10よりApp Transport Securityに対応いたします。  
-リリースまで今暫くお待ちください。
+AdStirのSDKは、v2.5.10よりApp Transport Securityに対応しております。
 
 ## ATSへの対応方法
 
