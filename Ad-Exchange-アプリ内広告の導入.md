@@ -1,0 +1,117 @@
+## 対応OS
+
+iOS 6.0以降必須  
+(Amazonモバイル広告は、iOS 7.0以降のみ対応)
+
+## プロジェクトへのSDKの追加
+
+以前のバージョンのSDKを利用されている場合は、必ず関連するファイルを全て削除してください。
+
+1. `GoogleMobileAds.framework`、`AdstirAds.framework`、`libAdMobMediationAdapter-AdstirAds.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+1. `Copy items if needed`にチェックを入れます。
+1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
+1. `Finish`をクリックします。
+
+### Amazonモバイル広告を利用される場合
+
+1. `AmazonAds.framework`、`libAdstirAdsMediationAdapter-Amazon.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+1. `Copy items if needed`にチェックを入れます。
+1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
+1. `Finish`をクリックします。
+
+## 依存Framework/Libraryの追加
+
+名前|ステータス
+----|----
+CoreBluetooth.framework|Optional
+SafariServices.framework|Optional
+MediaPlayer.framework|Required
+
+AdStirのSDKが必要とするFrameworkは、自動的に追加されます。
+
+### Amazonモバイル広告を利用される場合
+
+名前|ステータス
+----|----
+CoreLocation.framework|Required
+
+`CoreLocation.framework`を追加しても、エンドユーザー様に無断で位置情報を取得することはございません。
+
+## ビルド設定の変更
+
+1. プロジェクトファイル設定画面を開きます
+1. 動画広告を組み込むビルドターゲットを選択します
+1. **Build Target**タブを選択します
+1. 画面右側の検索窓に**Other Linker Flags**と入力し、検索します
+1. **Other Linker Flags**欄に、**-ObjC**と設定します  
+提携アドネットワークのSDKを呼び出すためには、この設定が必須となり、設定がされていない場合は、案件切れ扱いとなってしまいます
+1. 組み込む対象の全てのビルドターゲットに、同じ設定を行います  
+もしくは、この設定はプロジェクト単位で設定することも可能です
+
+## 広告の設置
+
+### SDKの実装
+
+#### Swift
+
+Comming soon...
+
+#### Objective-C
+
+- ViewController.m
+
+```objc
+@import GoogleMobileAds;
+
+@interface ViewController () <GADBannerViewDelegate>
+
+@property (nonatomic, strong) DFPBannerView *bannerView;
+
+@end
+
+@implementation
+
+- (void)viewDidLoad
+{
+    // ここでは、320x50サイズのバナー広告を表示します。
+    // サイズについての詳細は、営業担当者からお知らせ致します。
+    DFPBannerView *bannerView = [[DFPBannerView alloc] initWithAdSize:kGADAdSizeBanner origin:CGPointMake(0, UIApplication.sharedApplication.statusBarFrame.size.height)];
+    bannerView.validAdSizes = @[NSValueFromGADAdSize(kGADAdSizeBanner)];
+
+    // 実際に配信に使用するAd Unit IDは、営業担当者から別途お知らせ致します。
+    // こちらはテスト用のIDになります。
+    bannerView.adUnitID = @"/34264398/united_adstir_sample_ios_87406/banner";
+    bannerView.rootViewController = self;
+    // デリゲートは必要に応じて実装してください
+    // See also: https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/ad-events
+    bannerView.delegate = self;
+
+    DFPRequest *request = DFPRequest.new;
+
+    [bannerView loadRequest:request];
+    [self.view addSubview:bannerView];
+
+    self.bannerView = bannerView;
+}
+
+- (void)didReceiveMemoryWarning {
+    [super didReceiveMemoryWarning];
+    // Dispose of any resources that can be recreated.
+}
+
+- (void)dealloc {
+    self.bannerView.delegate = self;
+    self.bannerView = nil;
+}
+
+@end
+```
+
+### 対応している広告サイズ
+
+- バナー広告
+  - 320x50
+  - 320x100
+  - 300x250
+
+### 更新履歴
