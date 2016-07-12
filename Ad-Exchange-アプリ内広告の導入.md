@@ -54,7 +54,7 @@ AdStirのSDKを呼び出すためにはこの設定が必須となり、設定�
 
 #### Swift
 
--　ViewController.swift
+- ViewController.swift
 
 ```swift
 import UIKit
