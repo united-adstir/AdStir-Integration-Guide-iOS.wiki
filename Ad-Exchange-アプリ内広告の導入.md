@@ -18,6 +18,7 @@ iOS 6.0以降必須
 1. `Copy items if needed`にチェックを入れます。
 1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
 1. `Finish`をクリックします。
+1. [[ATSを無効化|App Transport Security(ATS)への対応#ats%E3%81%AE%E7%84%A1%E5%8A%B9%E5%8C%96%E9%9D%9E%E6%8E%A8%E5%A5%A8]]します。
 
 ## 依存Framework/Libraryの追加
 
