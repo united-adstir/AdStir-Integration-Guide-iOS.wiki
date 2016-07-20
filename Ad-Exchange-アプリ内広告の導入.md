@@ -101,6 +101,17 @@ class ViewController: UIViewController, GADBannerViewDelegate {
         self.bannerView.delegate = nil
         self.bannerView = nil
     }
+
+    // MARK: -
+    // MARK: GADBannerViewDelegate
+
+    func adViewDidReceiveAd(bannerView: GADBannerView!) {
+        // 広告取得完了時の動作を実装
+    }
+
+    func adView(bannerView: GADBannerView!, didFailToReceiveAdWithError error: GADRequestError!) {
+        // 広告取得失敗時の動作を実装
+    }
 }
 ```
 
@@ -150,6 +161,17 @@ class ViewController: UIViewController, GADBannerViewDelegate {
 - (void)dealloc {
     self.bannerView.delegate = self;
     self.bannerView = nil;
+}
+
+#pragma mark -
+#pragma mark GADBannerViewDelegate
+
+- (void)adViewDidReceiveAd:(GADBannerView *)bannerView {
+    // 広告取得完了時の動作を実装
+}
+
+- (void)adView:(GADBannerView *)bannerView didFailToReceiveAdWithError:(GADRequestError *)error {
+    // 広告取得失敗時の動作を実装
 }
 
 @end
