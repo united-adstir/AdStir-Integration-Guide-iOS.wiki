@@ -32,6 +32,8 @@ AdStirのSDKが必要とするFrameworkは、自動的に追加されます。
 
 ### Amazonモバイル広告を利用される場合
 
+**Amazonモバイル広告は、Bitcodeに対応しておりませんので、ご注意下さい。**
+
 名前|ステータス
 ----|----
 CoreLocation.framework|Required
