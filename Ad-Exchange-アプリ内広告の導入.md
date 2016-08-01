@@ -26,9 +26,8 @@ iOS 6.0以降必須
 ----|----
 CoreBluetooth.framework|Optional
 SafariServices.framework|Optional
+WebKit.framework|Optional
 MediaPlayer.framework|Required
-
-AdStirのSDKが必要とするFrameworkは、自動的に追加されます。
 
 ### Amazonモバイル広告を利用される場合
 
