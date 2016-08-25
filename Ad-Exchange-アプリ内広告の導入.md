@@ -158,7 +158,7 @@ class ViewController: UIViewController, GADBannerViewDelegate {
 }
 
 - (void)dealloc {
-    self.bannerView.delegate = self;
+    self.bannerView.delegate = nil;
     self.bannerView = nil;
 }
 
