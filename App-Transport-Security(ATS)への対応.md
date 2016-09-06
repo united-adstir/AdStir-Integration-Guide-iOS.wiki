@@ -39,6 +39,7 @@ AdStir CPCでは、システムとしてSSLに対応しているネットワー�
 
 具体的には、下記のような記述になっていれば、ATSに対応が可能です。
 
+```html
     <script type="text/javascript">
     var adstir_vars = {
         ver     : "4.0",
@@ -49,6 +50,7 @@ AdStir CPCでは、システムとしてSSLに対応しているネットワー�
     };
     </script>
     <script type="text/javascript" src="https://js.ad-stir.com/js/adstir.js?20130527"></script>
+```
 
 ## メディエーションSDKを利用する場合
 
@@ -62,21 +64,27 @@ v2.5.10以降のAdStir SDKは、設定を変更することでSSL通信を無効
 
 ■Objective-Cの場合
 
+```objc
     [AdstirConfig setSSLModeEnabled:NO];
+```
 
 ■Swiftの場合
 
+```swift
     AdstirConfig.setSSLModeEnabled(false)
+```
 
 ## ATSの無効化(非推奨)
 
 上記の制限をやむを得ず回避する必要がある場合、弊社として推奨は致しませんが、ビルド時の設定によりATSを無効化することが可能です。  
 プロジェクト内にある、Info.plistファイルをSource Codeモードで開き、下記の記述を追加します。
 
+```xml
     <key>NSAppTransportSecurity</key>
     <dict>
         <key>NSAllowsArbitraryLoads</key>
         <true/>
     </dict>
+```
 
 この設定は、iOS9から強化されたセキュリティを無効にする方法であるため、最終手段としてお使いいただく事をお勧めいたします。
