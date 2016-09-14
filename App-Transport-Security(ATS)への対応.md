@@ -77,30 +77,6 @@ v2.5.10以降のAdStir SDKは、設定を変更することでSSL通信を無効
 ## ATSの無効化(非推奨)
 
 ビルド時の設定によりATSを無効化するには、下記の手順を実行します。
-
-### iOS 10以降
-
-iOS 10以降では、接続の種類ごとにATSの有効/無効を切り替える仕様に変更となりました。  
-プロジェクト内にある、Info.plistファイルをSource Codeモードで開き、下記の記述を追加します。
-
-```xml
-    <key>NSAppTransportSecurity</key>
-    <dict>
-        <key>NSAllowsArbitraryLoads</key>
-        <true/>
-        <key>NSAllowsArbitraryLoadsInWebContent</key>
-        <true/>
-    </dict>
-```
-
-iOS 10以降より、`SafariViewController`を除くアプリ内Webブラウザおよび高レベルのHTTP通信APIに作用する新たなオプションとして、`NSAllowsArbitraryLoadsInWebContent`が追加されました。  
-iOS 10以降のデバイスでは、このキーをYESに設定することで、Webコンテンツの読み込みにおいてATSが無効化されます。  
-
-なお、提携ネットワークが必要とする設定につきましては、2016/9/12現在調査中となっております。  
-この情報は、随時アップデートを行って参ります。
-
-### iOS 9以前
-
 プロジェクト内にある、Info.plistファイルをSource Codeモードで開き、下記の記述を追加します。
 
 ```xml
