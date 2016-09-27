@@ -22,13 +22,6 @@ iOS 6.0以降必須
 
 ## 依存Framework/Libraryの追加
 
-名前|ステータス
-----|----
-CoreBluetooth.framework|Optional
-SafariServices.framework|Optional
-WebKit.framework|Optional
-MediaPlayer.framework|Required
-
 ### Amazonモバイル広告を利用される場合
 
 **Amazonモバイル広告は、Bitcodeに対応しておりませんので、ご注意下さい。**
@@ -36,6 +29,9 @@ MediaPlayer.framework|Required
 名前|ステータス
 ----|----
 CoreLocation.framework|Required
+EventKit.framework|Required
+EventKitUI.framework|Required
+JavaScriptCore.framework|Required
 
 `CoreLocation.framework`を追加しても、エンドユーザー様に無断で位置情報を取得することはございません。
 
