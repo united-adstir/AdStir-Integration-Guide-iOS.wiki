@@ -22,6 +22,14 @@ iOS 6.0以降必須
 
 ## 依存Framework/Libraryの追加
 
+名前|ステータス
+----|----
+CoreMotion.framework|Required
+GLKit.framework|Required
+SafariServices.framework|Optional
+
+iOS 10以降では、CoreMotionをリンクする場合、Info.plistに`Privacy - Motion Usage Description`(`NSMotionUsageDescription`)キーを追加し、使用理由を説明する必要があります。
+
 ### Amazonモバイル広告を利用される場合
 
 **Amazonモバイル広告は、Bitcodeに対応しておりませんので、ご注意下さい。**
