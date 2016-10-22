@@ -10,10 +10,9 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 プロジェクトにPodfileが存在しない場合は、
 組み込む対象の.xcodeprojファイルがあるディレクトリに移動し、下記のコマンドでPodfileを作成します。
 
-[source]
-----
+```bash
 $ pod init
-----
+```
 
 ## 2. Podfileの編集
 
@@ -21,27 +20,30 @@ $ pod init
 platformの行は、プロジェクトに応じて適宜設定してください。
 ※AdStirのSDKは、iOS 6.0以降でのみ動作します。
 
-[source,ruby]
-----
+```ruby
 platform: ios, "6.0"
 pod 'AdStir-Ads-SDK'
-----
+
+# AdMobメディエーションを利用する場合は、下記のコメントを外します。
+# pod 'AdStir-Ads-SDK/AdMobMediationAdapter'
+
+# (フルスクリーンでない)インタースティシャル広告を利用する場合は、下記のコメントを外します。
+# pod 'AdStir-Ads-SDK/AdstirLegacyInterstitial'
+```
 
 ## 3. SDKのインストール
 
 新規でAdStirのSDKを追加する場合は、下記のコマンドを実行します。
 
-[source]
-----
+```bash
 $ pod install
-----
+```
 
 更新または削除をする場合は、下記のコマンドを実行します。
 
-[source]
-----
+```bash
 $ pod update
-----
+```
 
 ## 4. アプリケーションの開発
 
@@ -52,10 +54,9 @@ $ pod update
 
 任意のファイルを開き、
 
-[source,objc]
-----
+```objc
 @import AdstirAds; // Swiftの場合は、セミコロンは必要ありません。
-----
+```
 
 と記述し、エラーが発生せずにビルドが成功すれば、組み込みは完了です。
 引き続き、マニュアルを参考に広告の組み込みを行って下さい。
