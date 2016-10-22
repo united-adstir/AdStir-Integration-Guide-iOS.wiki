@@ -1,5 +1,3 @@
-# CocoaPodsを利用した組み込み
-
 AdStirのSDKは、CocoaPodsを利用した組み込みにも対応しております。
 
 CocoaPodsのインストール方法、使い方は、下記の公式ガイドも併せてご覧下さい。
