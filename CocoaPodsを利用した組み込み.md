@@ -18,7 +18,8 @@ platformの行は、プロジェクトに応じて適宜設定してください
 ※AdStirのSDKは、iOS 6.0以降でのみ動作します。
 
 ```ruby
-platform: ios, "6.0"
+# Uncomment the next line to define a global platform for your project
+platform :ios, "6.0"
 pod 'AdStir-Ads-SDK'
 
 # AdMobメディエーションを利用する場合は、下記のコメントを外します。
@@ -26,6 +27,14 @@ pod 'AdStir-Ads-SDK'
 
 # (フルスクリーンでない)インタースティシャル広告を利用する場合は、下記のコメントを外します。
 # pod 'AdStir-Ads-SDK/AdstirLegacyInterstitial'
+
+target 'projectname' do
+  # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
+  # use_frameworks!
+
+  # Pods for projectname
+
+end
 ```
 
 ## 3. SDKのインストール
