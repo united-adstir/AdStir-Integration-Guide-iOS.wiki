@@ -1,0 +1,180 @@
+## 対応OS
+
+iOS 6.1以降必須、iOS8.0以降推奨  
+
+## プロジェクトへのSDKの追加
+
+以前のバージョンのSDKを利用されている場合は、必ず関連するファイルを全て削除してください。
+
+1. `GoogleMobileAds.framework`、`AdstirAds.framework`、`libAdMobMediationAdapter-AdstirAds.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+1. `Copy items if needed`にチェックを入れます。
+1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
+1. `Finish`をクリックします。
+
+## 提携ネットワークのライブラリの追加
+
+配布パッケージ内にある提携ネットワーク名のディレクトリを、プロジェクト内の任意のドラッグ&ドロップすることで追加ができます。
+
+1. 提携ネットワークのディレクトリを、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+1. `Copy items if needed`にチェックを入れます。
+1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
+1. `Finish`をクリックします。
+
+### 対応提携ネットワークについて
+
+フルスクリーン広告には、下記のネットワークが対応しています。
+
+ネットワーク|ATS|IPv6|Bitcode|容量\*
+---|---|---|---|---
+AppLovin|○|○|○|400KB
+Vungle|×|○|○|160KB
+
+\* 容量は、提携ネットワークのSDKと、メディエーションアダプタを追加したときに増加する概算容量です。  
+(Xcode標準設定のarmv7およびarm64アーキテクチャを使用する場合を想定しています。)  
+Bitcodeが利用可能な場合、端末にダウンロードされるサイズは更に減少します。
+
+Xcode 7以降で、ATS対応が未完了のネットワークを利用する場合には、下記の手順を実施します。
+
+- [[App Transport Security(ATS)への対応]]
+
+## 案件切れ時カスタムネットワーク表示機能
+
+フルスクリーン広告では、提携ネットワークの広告が案件切れした際、カスタムネットワークの広告を自動的に表示する機能がございます。  
+現在、この機能は下記の広告ネットワークが対応しております。
+
+- nend
+- i-mobile  
+6月27日にリリースされました、「フルスクリーンAD」にも対応しております。  
+i-mobile様の管理画面にて、「フルスクリーン/インステ(800x1200)」のサイズで広告枠を作成してください。  
+※ v2.0.23以降のSDKが必要になります。
+
+本機能では、パブリッシャー様での特別な実装は必要無く、プロジェクトに各社様のSDKが組み込まれていれば、自動的に広告が表示されます。  
+表示する広告枠の設定は、AdStirの管理画面のカスタム設定から行うことが出来ます。  
+各社様の管理画面から広告枠をご登録いただき、SDK用パラメータの設定をお願い致します。  
+なお、カスタムネットワークを利用する場合には、個別のアドネットワーク様とご契約いただく必要がございます。  
+
+### カスタムネットワーク用アダプタの組み込み方法
+
+1. 配布パッケージ内の対応ネットワーク様の名称のフォルダを、プロジェクトの任意の箇所にドラッグ&ドロップします。
+1. `Copy items if needed`にチェックを入れます。
+1. `Add to targets`欄で、カスタムネットワークを利用するすべてのターゲットにチェックを入れます。
+1. `Finish`をクリックします。
+
+### 他社様のSDKの組み込み方法
+
+このステップは、すでに他社様のSDKをご利用の場合には必要ありません。
+
+1. 他者様のSDKを入手し、プロジェクトの任意の箇所にドラッグ&ドロップします。
+プロジェクトへ追加が必要なファイルにつきましては、各社のマニュアルをご覧下さい。
+1. `Copy items if needed`にチェックを入れます。
+1. `Add to targets`欄で、カスタムネットワークを利用するすべてのターゲットにチェックを入れます。
+1. `Finish`をクリックします。
+
+## ビルド設定の変更
+
+1. プロジェクトファイル設定画面を開きます
+1. 動画広告を組み込むビルドターゲットを選択します
+1. **Build Target**タブを選択します
+1. 画面右側の検索窓に**Other Linker Flags**と入力し、検索します
+1. **Other Linker Flags**欄に、**-ObjC**と設定します  
+提携アドネットワークのSDKを呼び出すためには、この設定が必須となり、設定がされていない場合は、案件切れ扱いとなってしまいます
+1. 組み込む対象の全てのビルドターゲットに、同じ設定を行います  
+もしくは、この設定はプロジェクト単位で設定することも可能です
+
+## 依存Framework/Libraryの追加
+
+名前|ステータス
+----|----
+EventKit.framework|Required
+MessageUI.framework|Required
+MediaPlayer.framework|Required
+Social.framework|Required
+libz1.2.5.tbd|Required
+WebKit.framework|Optional
+
+### SDKの実装
+#### Swift
+ViewController.swift
+```swift
+// 下記のインポートが必要です
+import GoogleMobileAds
+
+class ViewController: UIViewController, GADInterstitialDelegate {
+    var interstitial: DFPInterstitial!
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+
+        // 実際に使用するAd Unit Idは営業担当者から別途お知らせ致します。
+        interstitial = DFPInterstitial(adUnitID: "xxxxxxxxxxxxxxxxxxxxxxxx")
+        // デリゲートは必要に応じて実装してください
+        // See also: https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/ad-events#gadinterstitialdelegate_implementation
+        interstitial.delegate = self
+        interstitial.load(DFPRequest())
+    }
+
+    // MARK: -
+    // MARK: GADInterstitialDelegate
+    
+    func interstitialDidReceiveAd(_ ad: GADInterstitial!){
+        interstitial.present(fromRootViewController: self)
+    }
+    
+    func interstitial(_ ad: GADInterstitial!, didFailToReceiveAdWithError error: GADRequestError!) {}
+    
+    func interstitialWillPresentScreen(_ ad: GADInterstitial!) {}
+    
+    func interstitialDidFail(toPresentScreen ad: GADInterstitial!) {}
+    
+    func interstitialWillDismissScreen(_ ad: GADInterstitial!) {}
+    
+    func interstitialDidDismissScreen(_ ad: GADInterstitial!) {}
+    
+    func interstitialWillLeaveApplication(_ ad: GADInterstitial!) {}
+}
+```
+
+#### Objective-C
+ViewController.m
+```objc
+// 下記のインポートが必要です
+@import GoogleMobileAds;
+
+@interface ViewController () <GADInterstitialDelegate>
+@property(nonatomic, strong) DFPInterstitial *interstitial;
+@end
+
+@implementation ViewController
+
+- (void)viewDidLoad
+{
+    // 実際に使用するAd Unit Idは営業担当者から別途お知らせ致します。
+    self.interstitial = [[DFPInterstitial alloc] initWithAdUnitID:@"xxxxxxxxxxxxxxxxxxxxxxxx"];
+    // デリゲートは必要に応じて実装してください
+    // See also: https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/ad-events#gadinterstitialdelegate_implementation
+    self.interstitial.delegate = self;
+    [self.interstitial loadRequest:[DFPRequest request]];
+}
+
+// MARK: -
+// MARK: GADInterstitialDelegate
+
+- (void)interstitialDidReceiveAd:(GADInterstitial *)ad
+{
+    [self.interstitial presentFromRootViewController:self];
+}
+
+- (void)interstitial:(GADInterstitial *)ad didFailToReceiveAdWithError:(GADRequestError *)error {}
+
+- (void)interstitialWillPresentScreen:(GADInterstitial *)ad {}
+
+- (void)interstitialDidFailToPresentScreen:(GADInterstitial *)ad {}
+
+- (void)interstitialWillDismissScreen:(GADInterstitial *)ad {}
+
+- (void)interstitialDidDismissScreen:(GADInterstitial *)ad {}
+
+- (void)interstitialWillLeaveApplication:(GADInterstitial *)ad {}
+
+@end
+```
