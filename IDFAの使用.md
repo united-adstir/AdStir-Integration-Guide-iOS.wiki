@@ -5,8 +5,9 @@
 広告識別子の取得方法は、下記取得サンプルと、[公式ドキュメント(英語)](https://developer.apple.com/library/ios/documentation/AdSupport/Reference/ASIdentifierManager_Ref/)をご覧下さい。
 
 Swiftの例
-```
-import AdSupport // AdSupport.frameworkが必要です
+```swift
+// AdSupport.frameworkが必要です
+import AdSupport
 ...
 let identifierManager = ASIdentifierManager()
 if(identifierManager.isAdvertisingTrackingEnabled) {
@@ -15,8 +16,9 @@ if(identifierManager.isAdvertisingTrackingEnabled) {
 ```
 
 Objective-Cの例
-```
-@import AdSupport; // AdSupport.frameworkが必要です
+```objective-c
+// AdSupport.frameworkが必要です
+@import AdSupport;
 ...
 ASIdentifierManager *identifierManager = [ASIdentifierManager sharedManager];
 if ([identifierManager isAdvertisingTrackingEnabled]) 
