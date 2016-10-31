@@ -1,16 +1,9 @@
 [[Home]]
 
-### Japanese
+* [AdStir](https://ja.ad-stir.com/ "AdStir")
+* [AdStirログイン](https://ja.ad-stir.com/login "AdStirログイン")
+* [AdStir Integration Guide for iOS](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/ "AdStir Integration Guide for iOS")
+* [AdStir Integration Guide for Android](https://github.com/united-adstir/AdStir-Integration-Guide-Android/ "AdStir Integration Guide for Android")
+* [AdStir Integration Guide for Web](https://github.com/united-adstir/AdStir-Integration-Guide-Web/ "AdStir Integration Guide for Web")
 
-- インタースティシャル広告
-  - [[フルスクリーン広告の導入]]
-
-- 動画広告
-  - [[動画リワード広告の導入]]
-
-- その他
-  - [[App Transport Security(ATS)への対応]]
-  - [[CocoaPodsを利用した組み込み]]
-
-### English
 
