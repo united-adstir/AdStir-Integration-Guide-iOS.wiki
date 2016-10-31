@@ -69,6 +69,6 @@ $ pod update
 
 ## 付録
 
-- http://wiki.ad-stir.com/IOS%E3%82%A2%E3%83%97%E3%83%AA%E3%81%B8%E3%81%AE%E5%B0%8E%E5%85%A5[バナー広告の組み込み(Objective-C)]
-- http://wiki.ad-stir.com/IOS%E3%82%A2%E3%83%97%E3%83%AA%E3%81%B8%E3%81%AE%E5%B0%8E%E5%85%A5(Swift%E7%B7%A8)[バナー広告の組み込み(Swift)]
-- http://wiki.ad-stir.com/SDK%E5%AE%9F%E8%A3%85%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB[マニュアルインデックス]
+- [バナー広告の組み込み(Objective-C)] (http://wiki.ad-stir.com/IOS%E3%82%A2%E3%83%97%E3%83%AA%E3%81%B8%E3%81%AE%E5%B0%8E%E5%85%A5)
+- [バナー広告の組み込み(Swift)] (http://wiki.ad-stir.com/IOS%E3%82%A2%E3%83%97%E3%83%AA%E3%81%B8%E3%81%AE%E5%B0%8E%E5%85%A5(Swift%E7%B7%A8))
+- [マニュアルインデックス] (http://wiki.ad-stir.com/SDK%E5%AE%9F%E8%A3%85%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
