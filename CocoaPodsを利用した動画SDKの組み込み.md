@@ -1,4 +1,5 @@
-AdStirのSDKは、CocoaPodsを利用した組み込みにも対応しております。
+AdStirの動画SDKではローカルのpodspecを指定することでCocoaPodsを利用した組み込みが可能です。
+podspecファイルはv2.7.3以上のSDKに同梱されております。
 
 CocoaPodsのインストール方法、使い方は、下記の公式ガイドも併せてご覧下さい。  
 http://guides.cocoapods.org/using/using-cocoapods.html
@@ -22,26 +23,27 @@ platformの行は、プロジェクトに応じて適宜設定してください
 ※AdStirのSDKは、iOS 6.1以降でのみ動作します。
 
 ```
+  platform :ios, '7.0'
   pod 'AdStir-Ads-SDK-VideoAdSDKBundled/<OPTION>', :path => '<PATH>'
 ```
 
 * \<PATH>にはSDKの準備で展開したフォルダを指定してください。
 * \<OPTION>は下記の表を参考にして指定してください。
 
-|\<OPTION>|機能|
+|\<OPTION>|説明|
 |:---|:---|
-|AdColony|AdColonyを使用する際に指定してください|
-|AppLovin|AppLovinを使用する際に指定してください|
-|Maio|MaioのSDKを使用する際に指定してください|
-|SmaAD|SmaADを使用する際に指定してください|
-|UnityAds|UnityAdsを使用する際に指定してください|
-|Vungle|Vungleを使用する際に指定してください|
-|All-Incentivized|動画リワード広告を使用する際に指定してください|
-|All-Interstitial|全画面インタースティシャル広告を使用する際に指定してください|
-|IMobile|IMobileを使用する際に指定してください|
-|Nend|Nendを使用する際に指定してください|
-|AdMob-MediationAdapter|AdExchangeインタースティシャル広告を使用する際に指定してください|
-|All|全てのSDKを組み込む際に指定してください|
+|AdColony|AdColonyに関連するライブラリがプロジェクトに組み込まれます|
+|AppLovin|AppLovinに関連するライブラリがプロジェクトに組み込まれます|
+|Maio|Maioに関連するライブラリがプロジェクトに組み込まれます|
+|SmaAD|SmaADに関連するライブラリがプロジェクトに組み込まれます|
+|UnityAds|UnityAdsに関連するライブラリがプロジェクトに組み込まれます|
+|Vungle|Vungleに関連するライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
+|All-Incentivized|動画リワード広告に関連する全てのライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
+|All-Interstitial|全画面インタースティシャル広告に関連する全てのライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
+|IMobile|i-mobileに関連するライブラリがプロジェクトに組み込まれます<br>[全画面インタースティシャル広告のカスタムネットワーク](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E3%83%95%E3%83%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5#%E6%A1%88%E4%BB%B6%E5%88%87%E3%82%8C%E6%99%82%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A1%A8%E7%A4%BA%E6%A9%9F%E8%83%BD)にi-mobileを設定した際に指定してください|
+|Nend|Nendに関連するライブラリがプロジェクトに組み込まれます<br>[全画面インタースティシャル広告のカスタムネットワーク](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E3%83%95%E3%83%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5#%E6%A1%88%E4%BB%B6%E5%88%87%E3%82%8C%E6%99%82%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A1%A8%E7%A4%BA%E6%A9%9F%E8%83%BD)にNendを設定した際に指定してください|
+|AdMob-MediationAdapter|[AdExchangeインタースティシャル広告](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/AdExchange%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5)を使用する際に指定してください|
+|All|全てのライブラリがプロジェクトに組み込まれます。<br>このオプションを指定する際はplatformに7.0以上を指定してください|
 
 * サンプル
 ```ruby
@@ -77,13 +79,4 @@ $ pod update
 新規でPodfileを作成した場合には、同じディレクトリに**プロジェクト名.xcworkspace**というファイルが作成されますので、そのファイルを開いてアプリケーションの開発を行います。  
 既存のPodfileに追記した場合は、引き続き同じワークスペースで開発を進めてください。
 
-## 5. ビルド
 
-任意のファイルを開き、
-
-```objc
-@import AdstirAds; // Swiftの場合は、セミコロンは必要ありません。
-```
-
-と記述し、エラーが発生せずにビルドが成功すれば、組み込みは完了です。  
-引き続き、マニュアルを参考に広告の組み込みを行って下さい。
