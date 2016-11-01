@@ -45,7 +45,7 @@ platformの行は、プロジェクトに応じて適宜設定してください
 |AdMob-MediationAdapter|[AdExchangeインタースティシャル広告](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/AdExchange%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5)を使用する際に指定してください|
 |All|全てのライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
 
-* サンプル(動画リワード広告を使用する場合)
+* Podfile(動画リワード広告を使用する場合の例)
 ```ruby
 # Uncomment the next line to define a global platform for your project
 platform :ios, "7.0"
