@@ -1,4 +1,4 @@
-AdStirの動画SDKではローカルのpodspecを指定することで、CocoaPodsを利用した組み込むことができます。  
+AdStirの動画SDKではローカルのpodspecを指定することで、CocoaPodsを利用して組み込むことができます。  
 podspecファイルはver.2.7.3以上の動画SDKに同梱されております。
 
 CocoaPodsのインストール方法、使い方は、下記の公式ガイドも併せてご覧下さい。  
