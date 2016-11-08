@@ -131,7 +131,7 @@ class ViewController: UIViewController, GADBannerViewDelegate {
 
 @end
 
-@implementation
+@implementation ViewController
 
 - (void)viewDidLoad
 {
