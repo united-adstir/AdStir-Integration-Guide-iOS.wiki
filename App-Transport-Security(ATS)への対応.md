@@ -96,7 +96,7 @@ iOS 10向けの情報を公開しておりましたが、iOS 10以降に追加�
 v2.7.3以降にバンドルされているAdColony SDKはATSに対応していますが、ローカルホストへのhttp通信が必要になります。  
 XCode8をご利用の場合、Info.plistに下記の記述をお願いいたします。
 * iOS10以上対応の場合
-```
+```xml
 <key>NSAppTransportSecurity</key>
 <dict>
     <key>NSAllowsLocalNetworking</key>
@@ -105,7 +105,7 @@ XCode8をご利用の場合、Info.plistに下記の記述をお願いいたし�
 ```
 
 * iOS9以上対応の場合
-```
+```xml
 <key>NSAppTransportSecurity</key>
 <dict>
     <key>NSAllowsArbitraryLoads</key>
