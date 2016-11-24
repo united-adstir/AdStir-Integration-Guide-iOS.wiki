@@ -1,0 +1,8 @@
+当パッケージにおきまして、VungleのSDKの構成ファイルに不足がございました。  
+問題に対応しましたバージョンのファイル`AdstirAdsSdkiOS-2.7.0r2-VideoAdSDKBundled.zip`が管理画面から取得可能となっておりますので、大変お手数をお掛けいたしますが、下記の手順にて差し替えを実施していただき、表示の確認をしていただきますよう、お願い申し上げます。
+
+1. プロジェクトからVungleSDK.frameworkを削除する
+1. 添付ファイル内のVungleSDK.embeddedframeworkをVungleSDK.frameworkが合った場所にドラッグ&ドロップする
+1. ターゲット(もしくはプロジェクト)のビルド設定において、VungleSDK.embeddedframeworkがFramework Search Pathの対象になっていることを確認する。
+1. ビルドする
+1. インタースティシャル広告を表示し、5秒経過後に閉じるボタンが表示されることを確認する
