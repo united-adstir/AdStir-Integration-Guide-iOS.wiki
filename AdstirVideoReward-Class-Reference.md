@@ -76,9 +76,10 @@
 ***
 
 # Instance Methods
-* [[-initWithMedia:spot:|AdstirVideoReward-Class-Reference#initwithmediaspot]]
-* [[-load|AdstirVideoReward-Class-Reference#load]]
-* [[-canShow|AdstirVideoReward-Class-Reference#canshow]]
+* [[-initWithMedia:spot:|AdstirVideoReward-Class-Reference#-initwithmediaspot]]
+* [[-load|AdstirVideoReward-Class-Reference#-load]]
+* [[-canShow|AdstirVideoReward-Class-Reference#-canshow]]
+* [[-showFromViewController:|AdstirVideoReward-Class-Reference#-showfromviewcontroller]]
 
 ***
 
@@ -115,7 +116,7 @@
 ***
 
 ## -canShow
-広告が再生できる場合はYES、できない場合はNOを返します
+広告が再生できる場合はYES、できない場合はNOを返します。
 
 ```objc
 - (BOOL)canShow
@@ -128,63 +129,17 @@
 
 ***
 
-## 
+## -showFromViewController:
+広告の再生を行います。再生の開始、失敗、完了の通知が必要な場合は[[AdstirIncentivizedVideoAdInternalDelegate|]]を実装してください。
+
+
 ```objc
+- (void)showFromViewController:(UIViewController *)viewController
 ```
 
 ### Parameters
 
-* __
-    * 
-
-### Returns
-
-* __
-    * 
-
-***## 
-```objc
-```
-
-### Parameters
-
-* __
-    * 
-
-### Returns
-
-* __
-    * 
-
-***## 
-```objc
-```
-
-### Parameters
-
-* __
-    * 
-
-### Returns
-
-* __
-    * 
-
-***## 
-```objc
-```
-
-### Parameters
-
-* __
-    * 
-
-### Returns
-
-* __
-    * 
+* _viewController_
+    * 呼び出し元のViewController
 
 ***
-
-
-- (BOOL)canShow
