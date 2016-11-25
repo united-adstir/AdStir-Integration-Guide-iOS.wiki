@@ -3,9 +3,9 @@
 ## Class Methods
 * [[+prepareWithMedia:spots:|AdstirVideoReward-Class-Reference#preparewithmediaspots]]
 * [[+setMediaUserID:|AdstirVideoReward-Class-Reference#setmediauserid]]
-* [[+mediaUserID:|AdstirVideoReward-Class-Reference#mediauserid]]
+* [[+mediaUserID|AdstirVideoReward-Class-Reference#mediauserid]]
 * [[+setTestModeEnabled:|AdstirVideoReward-Class-Reference#settestmodeenabled]]
-* [[+testModeEnabled:|AdstirVideoReward-Class-Reference#testmodeenabled]]
+* [[+testModeEnabled|AdstirVideoReward-Class-Reference#testmodeenabled]]
 
 ***
 
@@ -63,14 +63,33 @@
 + (BOOL)testModeEnabled
 ```
 
-### 
+***
+
+## Instance Methods
+* [[-initWithMedia:spot:|AdstirVideoReward-Class-Reference#initwithmediaspot]]
+
+***
+
+### -initWithMedia:spot:  
+
 
 ```objc
+- (instancetype)initWithMedia:(NSString *)media spot:(NSUInteger)spot
 ```
 
 #### Parameters
-* __
-    * 
+
+* _media_
+    * メディアID
+
+* _spot_
+    * スポットID
+
+
+#### Returns
+
+* _instancetype_
+    * 初期化済みのAdstirVideoRewardのインスタンス
 
 ***
 
