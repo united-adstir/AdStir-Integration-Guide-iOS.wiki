@@ -3,7 +3,7 @@
 ## Class Methods
 * [[+prepareWithMedia:spots:|AdstirVideoReward-Class-Reference#preparewithmediaspots]]
 * [[+setMediaUserID:|AdstirVideoReward-Class-Reference#setmediauserid]]
-* [[+setTestModeEnabled:|AdstirVideoReward-Class-Reference#settestmodeenabled]
+* [[+setTestModeEnabled:|AdstirVideoReward-Class-Reference#settestmodeenabled]]
 
 
 ***
