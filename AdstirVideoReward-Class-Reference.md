@@ -1,7 +1,8 @@
 動画視聴型インセンティブ広告を呼び出すオブジェクトです。
 
 ## Class Methods
-* [[+prepareWithMedia:spots:|AdstirVideoReward Class Reference#]]
+* [[+prepareWithMedia:spots:|AdstirVideoReward-Class-Reference#preparewithmediaspots]]
+
 ***
 
 ### +prepareWithMedia:spots:
