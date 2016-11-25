@@ -1,83 +1,74 @@
 動画視聴型インセンティブ広告を呼び出すためのクラスです。
 
-## Class Methods
+# Class Methods
 * [[+prepareWithMedia:spots:|AdstirVideoReward-Class-Reference#preparewithmediaspots]]
 * [[+setMediaUserID:|AdstirVideoReward-Class-Reference#setmediauserid]]
 * [[+mediaUserID|AdstirVideoReward-Class-Reference#mediauserid]]
 * [[+setTestModeEnabled:|AdstirVideoReward-Class-Reference#settestmodeenabled]]
 * [[+testModeEnabled|AdstirVideoReward-Class-Reference#testmodeenabled]]
 
-***
-
-### +prepareWithMedia:spots:
+## +prepareWithMedia:spots:
 広告の初期化を行います。
 ```objc
 + (void)prepareWithMedia:(NSString *)media spots:(NSArray *)spots
 ```
 
-#### Parameters
+### Parameters
 * _media_
     * メディアID
 
 * _spots_
     * スポットID
 
-***
-
-### +setMediaUserID:
+## +setMediaUserID:
 メディアユーザIDを設定します。メディアユーザーIDを設定していない場合は、[成果のコールバックURLへの通知](https://github.com/united-adstir/AdStir-Integration-Guide-Android/wiki/%E5%8B%95%E7%94%BB%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%86%E3%82%A3%E3%83%96%E4%BB%98%E4%B8%8E%E3%82%92%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AFURL%E3%81%B8%E9%80%9A%E7%9F%A5%E3%81%99%E3%82%8B)を行いません。
 ```objc
 + (void)setMediaUserID:(NSString *)mediaUserID
 ```
 
-#### Parameters
+### Parameters
 * _mediaUserID_
     * メディアユーザID
 
-***
 
-### +mediaUserID
+## +mediaUserID
 メディアユーザIDを取得します。
 ```objc
 + (NSString *)mediaUserID
 ```
 
-***
 
-### +setTestModeEnabled:
+## +setTestModeEnabled:
 テストモードの有効/無効を切り替えます。有効にする場合はYES、無効にする場合はNOを設定してください。デフォルトではテストモードは無効になっています。
 ```objc
 + (void)setTestModeEnabled:(BOOL)enabled;
 ```
 
-#### Parameters
+### Parameters
 * _enabled_
     * テストモードの有効/無効
 
-***
 
-### +testModeEnabled
+## +testModeEnabled
 テストモードの有効/無効を取得します。
 
 ```objc
 + (BOOL)testModeEnabled
 ```
 
-***
 
-## Instance Methods
+# Instance Methods
 * [[-initWithMedia:spot:|AdstirVideoReward-Class-Reference#initwithmediaspot]]
 
 ***
 
-### -initWithMedia:spot:  
-
+## -initWithMedia:spot:  
 
 ```objc
 - (instancetype)initWithMedia:(NSString *)media spot:(NSUInteger)spot
 ```
 
-#### Parameters
+### Parameters
 
 * _media_
     * メディアID
@@ -86,7 +77,7 @@
     * スポットID
 
 
-#### Returns
+### Returns
 
 * _instancetype_
     * 初期化済みのAdstirVideoRewardのインスタンス
