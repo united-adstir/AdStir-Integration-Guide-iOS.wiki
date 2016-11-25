@@ -2,7 +2,8 @@
 
 ## Class Methods
 * [[+prepareWithMedia:spots:|AdstirVideoReward-Class-Reference#preparewithmediaspots]]
-* [[+setMediaUserID:|AdstirVideoReward-Class-Reference#+setMediaUserId:]]
+* [[+setMediaUserID:|AdstirVideoReward-Class-Reference#setmediauserid]]
+* [[+setTestModeEnabled:|AdstirVideoReward-Class-Reference#settestmodeenabled]
 
 
 ***
@@ -34,17 +35,15 @@
 
 ***
 
-
-
-
-### 
-
+### +setTestModeEnabled:
+ テストモードの有効/無効を切り替えます。デフォルトではテストモードは無効になっています。
 ```objc
++ (void)setTestModeEnabled:(BOOL)enabled;
 ```
 
 #### Parameters
-* __
-    * 
+* _enabled_
+    * テストモード
 
 ***
 
