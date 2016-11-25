@@ -7,6 +7,8 @@
 * [[+setTestModeEnabled:|AdstirVideoReward-Class-Reference#settestmodeenabled]]
 * [[+testModeEnabled|AdstirVideoReward-Class-Reference#testmodeenabled]]
 
+***
+
 ## +prepareWithMedia:spots:
 広告の初期化を行います。
 
@@ -75,11 +77,13 @@
 
 # Instance Methods
 * [[-initWithMedia:spot:|AdstirVideoReward-Class-Reference#initwithmediaspot]]
+* [[-load|AdstirVideoReward-Class-Reference#load]]
+* [[-canShow|AdstirVideoReward-Class-Reference#canshow]]
 
 ***
 
 ## -initWithMedia:spot:  
-
+インスタンスの初期化を行います。[[+prepareWithMedia:spots:|AdstirVideoReward-Class-Reference#preparewithmediaspots]]で初期化したIDと別のIDは使用できません。
 ```objc
 - (instancetype)initWithMedia:(NSString *)media spot:(NSUInteger)spot
 ```
@@ -100,13 +104,87 @@
 
 ***
 
-### 
+### -load
+広告の読み込みを行います。読み込みの完了、失敗の通知が必要な場合は[[AdstirIncentivizedVideoAdInternalDelegate|]]を実装してください。
 
+
+```objc
+-　(void)load
+```
+
+***
+
+## -canShow
+広告が再生できる場合はYES、できない場合はNOを返します
+
+```objc
+- (BOOL)canShow
+```
+
+### Returns
+
+* _BOOL_
+    * 再生の可否
+
+***
+
+## 
 ```objc
 ```
 
-#### Parameters
+### Parameters
+
+* __
+    * 
+
+### Returns
+
+* __
+    * 
+
+***## 
+```objc
+```
+
+### Parameters
+
+* __
+    * 
+
+### Returns
+
+* __
+    * 
+
+***## 
+```objc
+```
+
+### Parameters
+
+* __
+    * 
+
+### Returns
+
+* __
+    * 
+
+***## 
+```objc
+```
+
+### Parameters
+
+* __
+    * 
+
+### Returns
+
 * __
     * 
 
 ***
+
+
+- (BOOL)canShow
