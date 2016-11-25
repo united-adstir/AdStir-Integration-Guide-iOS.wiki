@@ -105,7 +105,7 @@
 
 ***
 
-### -load
+## -load
 広告の読み込みを行います。読み込みの完了、失敗の通知が必要な場合は[[AdstirIncentivizedVideoAdInternalDelegate|]]を実装してください。
 
 
