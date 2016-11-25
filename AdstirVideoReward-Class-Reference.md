@@ -1,7 +1,9 @@
-動画視聴型インセンティブ広告を呼び出すオブジェクトです。
+動画視聴型インセンティブ広告を呼び出すためのクラスです。
 
 ## Class Methods
 * [[+prepareWithMedia:spots:|AdstirVideoReward-Class-Reference#preparewithmediaspots]]
+* [[+setMediaUserID:|AdstirVideoReward-Class-Reference#+setMediaUserId:]]
+
 
 ***
 
@@ -17,5 +19,64 @@
 
 * _spots_
     * スポットID
+
+***
+
+### +setMediaUserID:
+メディアユーザIDを設定します。
+```objc
++ (void)setMediaUserID:(NSString *)mediaUserID
+```
+
+#### Parameters
+* _mediaUserID_
+    * メディアユーザID
+
+***
+
+
+
+
+### 
+
+```objc
+```
+
+#### Parameters
+* __
+    * 
+
+***
+
+### 
+
+```objc
+```
+
+#### Parameters
+* __
+    * 
+
+***
+
+### 
+
+```objc
+```
+
+#### Parameters
+* __
+    * 
+
+***
+
+### 
+
+```objc
+```
+
+#### Parameters
+* __
+    * 
 
 ***
