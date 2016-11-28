@@ -34,8 +34,8 @@
 
 ## delegate
 ネイティブ広告のレスポンスを受け取るDelegateを設定してください。  
-AdstirNativeAdDelegateのメソッドはすべてバックグラウンドスレッドで動作します。  
-UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:](http://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSObject_Class/Reference/Reference.html#//apple_ref/occ/instm/NSObject/performSelectorOnMainThread:withObject:waitUntilDone:)や[dispatch_sync(dispatch_get_main_queue(), ^(void){});](http://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man3/dispatch_get_main_queue.3.html)を利用してください。
+Delegateの詳細は[[こちら|AdstirNativeAdDelegate-Protocol-Reference]]をご覧ください。
+
 ```objc
 @property (nonatomic, weak) id<AdstirNativeAdDelegate> delegate;
 ```
