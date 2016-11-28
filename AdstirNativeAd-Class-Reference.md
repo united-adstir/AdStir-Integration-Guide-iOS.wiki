@@ -43,8 +43,8 @@ Delegateの詳細は[[こちら|AdstirNativeAdDelegate-Protocol-Reference]]を�
 ***
 
 # Class Methods
-* [[+setTestModeEnabled:|AdstirInterstitial-Class-Reference#settestmodeenabled]]
-* [[+testModeEnabled|AdstirInterstitial-Class-Reference#testmodeenabled]]
+* [[+setTestModeEnabled:|AdstirNativeAd-Class-Reference#settestmodeenabled]]
+* [[+testModeEnabled|AdstirNativeAd-Class-Reference#testmodeenabled]]
 
 ***
 
