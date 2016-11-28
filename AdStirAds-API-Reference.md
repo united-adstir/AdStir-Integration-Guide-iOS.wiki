@@ -1,3 +1,8 @@
+# バナー広告
+
+## Class Reference
+* [[AdstirMraidView|AdstirMraidView-Class-Reference]]
+
 # ネイティブ広告
 
 ## Class Reference
