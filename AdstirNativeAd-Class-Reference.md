@@ -42,7 +42,39 @@ Delegateの詳細は[[こちら|AdstirNativeAdDelegate-Protocol-Reference]]を�
 
 ***
 
-# Instance
+# Class Methods
+* [[+setTestModeEnabled:|AdstirInterstitial-Class-Reference#settestmodeenabled]]
+* [[+testModeEnabled|AdstirInterstitial-Class-Reference#testmodeenabled]]
+
+***
+
+## +setTestModeEnabled:
+テストモードの有効/無効を切り替えます。有効にする場合はYES、無効にする場合はNOを設定してください。デフォルトではテストモードは無効になっています。
+```objc
++ (void)setTestModeEnabled:(BOOL)enabled;
+```
+
+### Parameters
+* _enabled_
+    * テストモードの有効/無効
+
+***
+
+## +testModeEnabled
+テストモードの有効/無効を取得します。
+
+```objc
++ (BOOL)testModeEnabled
+```
+
+### Returns
+* _enabled_
+    * テストモードの有効/無効
+
+***
+
+
+# Instance　Methods
 
 * [[-init|AdstirNativeAd-Class-Reference#-init]]
 * [[-getAd|AdstirNativeAd-Class-Reference#-getad]]
