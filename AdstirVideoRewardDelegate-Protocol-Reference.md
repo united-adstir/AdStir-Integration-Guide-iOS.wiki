@@ -8,7 +8,7 @@
 * [[-adstirVideoRewardDidFinishPlayback:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidfinishplayback]]
 * [[-adstirVideoRewardDidComplete:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidcomplete]]
 * [[-adstirVideoRewardDidClose:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidclose]]
-* [[-adstirVideoRewardDidCancel:|AdstirVideoRewardDelegate-Protocol-Reference#adstirvideorewarddidcancel]]
+* [[-adstirVideoRewardDidCancel:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidcancel]]
 
 
 ***
