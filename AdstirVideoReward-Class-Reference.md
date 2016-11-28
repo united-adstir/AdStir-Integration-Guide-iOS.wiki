@@ -106,7 +106,7 @@
 ***
 
 ## -load
-広告の読み込みを行います。読み込みの完了、失敗の通知が必要な場合は[[AdstirIncentivizedVideoAdInternalDelegate|AdstirIncentivizedVideoAdInternalDelegate-Protocol-Reference]]を実装してください。
+広告の読み込みを行います。読み込みの完了、失敗の通知が必要な場合は[[AdstirVideoRewardDelegate|AdstirVideoRewardDelegate-Protocol-Reference]]を実装してください。
 
 
 ```objc
@@ -130,7 +130,7 @@
 ***
 
 ## -showFromViewController:
-広告の再生を行います。再生の開始、失敗、完了の通知が必要な場合は[[AdstirIncentivizedVideoAdInternalDelegate|AdstirIncentivizedVideoAdInternalDelegate-Protocol-Reference]]を実装してください。
+広告の再生を行います。再生の開始、失敗、完了の通知が必要な場合は[[AdstirVideoRewardDelegate|AdstirVideoRewardDelegate-Protocol-Reference]]を実装してください。
 
 
 ```objc
