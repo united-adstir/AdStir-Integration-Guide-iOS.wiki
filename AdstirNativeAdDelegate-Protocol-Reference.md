@@ -9,7 +9,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 ***
 
 ## -adstirNativeAdDidReceiveAd:response:
-広告が取得が成功した際に呼び出されます。
+広告の取得が成功した際に呼び出されます。
 
 ```objc
 - (void)adstirNativeAdDidReceiveAd:(AdstirNativeAd *)nativeAd response:(AdstirNativeAdResponse *)response;
@@ -23,7 +23,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 ***
 
 ## -adstirNativeAdDidFailToReceiveAd:
-広告が取得できなかった際に呼び出されます。
+広告の取得が失敗した際に呼び出されます。
 
 ```objc
 - (void)adstirNativeAdDidFailToReceiveAd:(AdstirNativeAd　＊)nativeAd;
