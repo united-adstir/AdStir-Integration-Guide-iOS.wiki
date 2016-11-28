@@ -20,6 +20,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
     * リクエスト
 * _response_
     * レスポンス
+
 ***
 
 ## -adstirNativeAdDidFailToReceiveAd:
