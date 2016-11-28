@@ -63,18 +63,18 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 
 
 # Instance Methods
-* [[bindImageToImageView|AdstirNativeAdResponse-Class-Reference#-bindimagetoimageview]]
-* [[bindImageToButton|AdstirNativeAdResponse-Class-Reference#-bindimagetobutton]]
-* [[getImageAsByte|AdstirNativeAdResponse-Class-Reference#-getimageasbyte]]
-* [[bindSmallImageToImageView|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetoimageview]]
-* [[bindSmallImageToButton|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetobutton]]
-* [[getSmallImageAsByte|AdstirNativeAdResponse-Class-Reference#-getsmallimageasbyte]]
-* [[click|AdstirNativeAdResponse-Class-Reference#-click]]
-* [[impression|AdstirNativeAdResponse-Class-Reference#-impression]]
+* [[-bindImageToImageView:|AdstirNativeAdResponse-Class-Reference#-bindimagetoimageview:]]
+* [[-bindImageToButton:|AdstirNativeAdResponse-Class-Reference#-bindimagetobutton:]]
+* [[-getImageAsByte|AdstirNativeAdResponse-Class-Reference#-getimageasbyte]]
+* [[-bindSmallImageToImageView:|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetoimageview:]]
+* [[-bindSmallImageToButton:|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetobutton:]]
+* [[-getSmallImageAsByte|AdstirNativeAdResponse-Class-Reference#-getsmallimageasbyte]]
+* [[-click|AdstirNativeAdResponse-Class-Reference#-click]]
+* [[-impression|AdstirNativeAdResponse-Class-Reference#-impression]]
 
 ***
 
-## -bindImageToImageView
+## -bindImageToImageView:
 バナー画像をUIImageViewに対して設定します。
 ```objc
 - (void)bindImageToImageView:(UIImageView *)imageView;
@@ -85,7 +85,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 
 ***
 
-## -bindImageToButton
+## -bindImageToButton:
 バナー画像をUIButtonに対して設定します。
 ```objc
 - (void)bindImageToButton:(UIButton *)button;
@@ -104,7 +104,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 
 ***
 
-## -bindSmallImageToImageView
+## -bindSmallImageToImageView:
 アイコン画像をUIImageViewに対して設定します。
 ```objc
 - (void)bindSmallImageToImageView:(UIImageView *)imageView;
@@ -115,7 +115,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 
 ***
 
-## -bindSmallImageToButton
+## -bindSmallImageToButton:
 アイコン画像をUIButtonに対して設定します。
 ```objc
 - (void)bindSmallImageToButton:(UIButton *)button;
