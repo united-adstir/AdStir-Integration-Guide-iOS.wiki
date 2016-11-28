@@ -1,6 +1,6 @@
 全画面インタースティシャル広告のデリゲートです。
 
-# Class Methods
+# Instance Methods
 * [[-adstirInterstitialDidLoad:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidload]]
 * [[-adstirInterstitial:didFailToLoadWithError:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidfailtoloadwitherror]]
 * [[-adstirInterstitialDidShow:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidshow]]
