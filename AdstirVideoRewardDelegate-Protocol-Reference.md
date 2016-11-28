@@ -1,14 +1,14 @@
 動画視聴型インセンティブ広告のデリゲートです。
 
 # Class Methods
-* [[-adstirVideoRewardDidLoad:|AdstirVideoRewardDelegete-Protocol-Reference#-adstirvideorewarddidload]]
-* [[-adstirVideoReward:didFailToLoadWithError:|AdstirVideoRewardDelegete-Protocol-Reference#-adstirvideoreward:didfailtoloadwitherror:]]
-* [[-adstirVideoRewardDidStart:|AdstirVideoRewardDelegete-Protocol-Reference#-adstirvideorewarddidstart:]]
-* [[-adstirVideoReward:didFailToPlaybackWithError:|AdstirVideoRewardDelegete-Protocol-Reference#-adstirvideoreward:didfailtoplaybackwitherror:]]
-* [[-adstirVideoRewardDidFinishPlayback:|AdstirVideoRewardDelegete-Protocol-Reference#-adstirvideorewarddidfinishplayback:]]
-* [[-adstirVideoRewardDidComplete:|AdstirVideoRewardDelegete-Protocol-Reference#-adstirvideorewarddidcomplete:]]
-* [[-adstirVideoRewardDidClose:|AdstirVideoRewardDelegete-Protocol-Reference#-adstirvideorewarddidclose:]]
-* [[-adstirVideoRewardDidCancel:|AdstirVideoRewardDelegete-Protocol-Reference#adstirvideorewarddidcancel:]]
+* [[-adstirVideoRewardDidLoad:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidload]]
+* [[-adstirVideoReward:didFailToLoadWithError:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideoreward:didfailtoloadwitherror:]]
+* [[-adstirVideoRewardDidStart:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidstart:]]
+* [[-adstirVideoReward:didFailToPlaybackWithError:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideoreward:didfailtoplaybackwitherror:]]
+* [[-adstirVideoRewardDidFinishPlayback:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidfinishplayback:]]
+* [[-adstirVideoRewardDidComplete:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidcomplete:]]
+* [[-adstirVideoRewardDidClose:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidclose:]]
+* [[-adstirVideoRewardDidCancel:|AdstirVideoRewardDelegate-Protocol-Reference#adstirvideorewarddidcancel:]]
 
 
 ***
