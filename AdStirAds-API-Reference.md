@@ -2,4 +2,4 @@
 * [[AdstirVideoReward|AdstirVideoReward-Class-Reference]]
 
 # Protocol Reference
-* [[AdstirIncentivizedVideoAdInternalDelegate|AdstirIncentivizedVideoAdInternalDelegate-Protocol-Reference]]
+* [[AdstirVideoRewardDelegate|AdstirVideoRewardDelegate-Protocol-Reference]]
