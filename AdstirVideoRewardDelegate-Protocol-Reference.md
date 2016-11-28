@@ -2,13 +2,13 @@
 
 # Class Methods
 * [[-adstirVideoRewardDidLoad:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidload]]
-* [[-adstirVideoReward:didFailToLoadWithError:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideoreward:didfailtoloadwitherror:]]
-* [[-adstirVideoRewardDidStart:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidstart:]]
-* [[-adstirVideoReward:didFailToPlaybackWithError:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideoreward:didfailtoplaybackwitherror:]]
-* [[-adstirVideoRewardDidFinishPlayback:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidfinishplayback:]]
-* [[-adstirVideoRewardDidComplete:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidcomplete:]]
-* [[-adstirVideoRewardDidClose:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidclose:]]
-* [[-adstirVideoRewardDidCancel:|AdstirVideoRewardDelegate-Protocol-Reference#adstirvideorewarddidcancel:]]
+* [[-adstirVideoReward:didFailToLoadWithError:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidfailtoloadwitherror]]
+* [[-adstirVideoRewardDidStart:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidstart]]
+* [[-adstirVideoReward:didFailToPlaybackWithError:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidfailtoplaybackwitherror]]
+* [[-adstirVideoRewardDidFinishPlayback:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidfinishplayback]]
+* [[-adstirVideoRewardDidComplete:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidcomplete]]
+* [[-adstirVideoRewardDidClose:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidclose]]
+* [[-adstirVideoRewardDidCancel:|AdstirVideoRewardDelegate-Protocol-Reference#adstirvideorewarddidcancel]]
 
 
 ***
@@ -51,7 +51,7 @@
 
 ### Parameters
 * _videoReward_
-    * 再生が開始されたインスタンス
+    * 再生を開始したインスタンス
 
 ***
 
@@ -93,7 +93,7 @@
 
 ### Parameters
 * _videoReward_
-    * リワードが付与したインスタンス
+    * リワードを付与したインスタンス
 
 ***
 
