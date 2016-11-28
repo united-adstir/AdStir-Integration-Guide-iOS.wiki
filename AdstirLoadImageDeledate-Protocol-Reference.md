@@ -9,8 +9,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 ***
 
 ## -adstirDidLoadImage:
-バナー画像が読み込まれた際に呼ばれます。  
-バナー画像をNSData型で受け取ります。
+バナー画像が読み込まれた際に呼ばれます。バナー画像はNSData型で受け取ります。
 
 ```objc
 - (void)adstirDidLoadImage:(NSData *) data;
