@@ -74,7 +74,7 @@ Delegateの詳細は[[こちら|AdstirNativeAdDelegate-Protocol-Reference]]を�
 ***
 
 
-# Instance　Methods
+# Instance Methods
 
 * [[-init|AdstirNativeAd-Class-Reference#-init]]
 * [[-getAd|AdstirNativeAd-Class-Reference#-getad]]
