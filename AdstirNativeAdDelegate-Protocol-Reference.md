@@ -8,7 +8,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 
 ***
 
-## -adstirDidLoadImage:
+## -adstirDidLoadImage:response:
 広告が取得が成功した際に呼び出されます。
 
 ```objc
