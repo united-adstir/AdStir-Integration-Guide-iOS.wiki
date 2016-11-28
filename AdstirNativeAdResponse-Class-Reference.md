@@ -44,8 +44,8 @@ CTAボタンテキストの文字列を返却します。
 
 ## loadImageDelegate
 バナー画像をNSDataで受け取るDelegateを設定してください。  
-AdstirLoadImageDeledateのメソッドはすべてバックグラウンドスレッドで動作します。  
-UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:](http://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSObject_Class/Reference/Reference.html#//apple_ref/occ/instm/NSObject/performSelectorOnMainThread:withObject:waitUntilDone:)や[dispatch_sync(dispatch_get_main_queue(), ^(void){});](http://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man3/dispatch_get_main_queue.3.html)を利用してください。
+Delegateの詳細は[[こちら|AdstirLoadImageDeledate-Protocol-Reference]]をご覧ください。
+
 ```objc
 @property (nonatomic, weak) id<AdstirLoadImageDeledate> loadImageDelegate;
 ```
@@ -53,8 +53,8 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 ***
 
 ## loadSmallImageDelegate
-アイコン画像をNSDataで受け取るDelegateを設定してください。 AdstirLoadSmallImageDeledateのメソッドはすべてバックグラウンドスレッドで動作します。 
-UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:](http://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSObject_Class/Reference/Reference.html#//apple_ref/occ/instm/NSObject/performSelectorOnMainThread:withObject:waitUntilDone:)や[dispatch_sync(dispatch_get_main_queue(), ^(void){});](http://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man3/dispatch_get_main_queue.3.html)を利用してください。
+アイコン画像をNSDataで受け取るDelegateを設定してください。   
+Delegateの詳細は[[こちら|AdstirLoadSmallImageDeledate-Protocol-Reference]]をご覧ください。
 ```objc
 @property (nonatomic, weak) id<AdstirLoadSmallImageDeledate> loadSmallImageDelegate;
 ```
