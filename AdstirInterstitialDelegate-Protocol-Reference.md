@@ -2,10 +2,10 @@
 
 # Class Methods
 * [[-adstirInterstitialDidLoad:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidload]]
-* [[-adstirInterstitial:didFailToLoadWithError:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitial:didfailtoloadwitherror:]]
-* [[-adstirInterstitialDidShow:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidshow:]]
-* [[-adstirInterstitial:didFailToShowWithError:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitial:didfailtoshowwitherror:]]
-* [[-adstirInterstitialDidClose:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidclose:]]
+* [[-adstirInterstitial:didFailToLoadWithError:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidfailtoloadwitherror]]
+* [[-adstirInterstitialDidShow:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidshow]]
+* [[-adstirInterstitial:didFailToShowWithError:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidfailtoshowwitherror]]
+* [[-adstirInterstitialDidClose:|AdstirInterstitialDelegate-Protocol-Reference#-adstirinterstitialdidclose]]
 
 
 ***
