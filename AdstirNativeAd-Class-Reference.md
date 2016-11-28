@@ -49,7 +49,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 
 ***
 
-## init
+## -init
 初期化を行います。
 ```objc
 - (id)init;
@@ -57,7 +57,7 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 
 ***
 
-## getAd
+## -getAd
 ネイティブ広告のリクエストを行います。
 必ず全ての設定を行ったあとで呼び出してください。
 ```objc
