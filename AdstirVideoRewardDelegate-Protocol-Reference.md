@@ -1,6 +1,6 @@
 動画視聴型インセンティブ広告のデリゲートです。
 
-# Class Methods
+# Instance Methods
 * [[-adstirVideoRewardDidLoad:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidload]]
 * [[-adstirVideoReward:didFailToLoadWithError:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidfailtoloadwitherror]]
 * [[-adstirVideoRewardDidStart:|AdstirVideoRewardDelegate-Protocol-Reference#-adstirvideorewarddidstart]]
