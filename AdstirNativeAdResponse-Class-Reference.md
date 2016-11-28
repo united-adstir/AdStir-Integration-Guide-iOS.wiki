@@ -63,11 +63,11 @@ UIを操作する場合は[performSelectorOnMainThread:withObject:waitUntilDone:
 
 
 # Instance Methods
-* [[-bindImageToImageView:|AdstirNativeAdResponse-Class-Reference#-bindimagetoimageview:]]
-* [[-bindImageToButton:|AdstirNativeAdResponse-Class-Reference#-bindimagetobutton:]]
+* [[-bindImageToImageView:|AdstirNativeAdResponse-Class-Reference#-bindimagetoimageview]]
+* [[-bindImageToButton:|AdstirNativeAdResponse-Class-Reference#-bindimagetobutton]]
 * [[-getImageAsByte|AdstirNativeAdResponse-Class-Reference#-getimageasbyte]]
-* [[-bindSmallImageToImageView:|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetoimageview:]]
-* [[-bindSmallImageToButton:|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetobutton:]]
+* [[-bindSmallImageToImageView:|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetoimageview]]
+* [[-bindSmallImageToButton:|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetobutton]]
 * [[-getSmallImageAsByte|AdstirNativeAdResponse-Class-Reference#-getsmallimageasbyte]]
 * [[-click|AdstirNativeAdResponse-Class-Reference#-click]]
 * [[-impression|AdstirNativeAdResponse-Class-Reference#-impression]]
