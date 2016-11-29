@@ -1,10 +1,10 @@
 バナー広告のデリゲートです。
 
 # Instance Methods
-* [[-adstirMraidViewWillPresentScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirMraidViewWillPresentScreen]]
-* [[-adstirMraidViewDidPresentScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewdidpresentscreen
-* [[-adstirMraidViewWillDismissScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwilldismissscreen
-* [[-adstirMraidViewWillLeaveApplication:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwillleaveapplication
+* [[-adstirMraidViewWillPresentScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwillpresentscreen]]
+* [[-adstirMraidViewDidPresentScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewdidpresentscreen]]
+* [[-adstirMraidViewWillDismissScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwilldismissscreen]]
+* [[-adstirMraidViewWillLeaveApplication:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwillleaveapplication]]
 
 ***
 
