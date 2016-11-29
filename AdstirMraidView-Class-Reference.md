@@ -21,7 +21,7 @@
 
 ## delegate
 バナー広告のDelegateを設定してください。
-AdstirMraidViewDelegateの詳細は[[こちら|]]をご覧ください。
+AdstirMraidViewDelegateの詳細は[[こちら|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwillleaveapplication]]をご覧ください。
 
 ```objc
 @property (weak) id<AdstirMraidViewDelegate> delegate;
