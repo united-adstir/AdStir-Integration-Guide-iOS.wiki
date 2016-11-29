@@ -3,6 +3,9 @@
 ## Class Reference
 * [[AdstirMraidView|AdstirMraidView-Class-Reference]]
 
+## Protocol Reference
+* [[AdstirMraidViewDelegate|AdstirMraidViewDelegate-Protocol-Reference]]
+
 # ネイティブ広告
 
 ## Class Reference
