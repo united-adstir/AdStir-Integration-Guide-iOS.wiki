@@ -21,7 +21,7 @@
 
 ## delegate
 バナー広告のDelegateを設定してください。
-AdstirMraidViewDelegateの詳細は[[こちら|https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5#%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%BA%83%E5%91%8A%E3%82%B5%E3%82%A4%E3%82%BA]]をご覧ください。
+AdstirMraidViewDelegateの詳細は[[こちら|]]をご覧ください。
 
 ```objc
 @property (weak) id<AdstirMraidViewDelegate> delegate;
@@ -100,7 +100,7 @@ YESを設定すると、AdstirMraidViewがWindowに追加される際に自動�
 
 ## -initWithAdSize:media:spot:
 親ビューの左上を起点として初期化を行います。  
-広告サイズについては[[こちら|]]をご覧ください。
+広告サイズについては[[こちら|https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5#%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%BA%83%E5%91%8A%E3%82%B5%E3%82%A4%E3%82%BA]]をご覧ください。
 
 ```objc
 - (instancetype)initWithAdSize:(AdstirAdSize)size media:(NSString *)media spot:(NSUInteger)spot
@@ -118,7 +118,7 @@ YESを設定すると、AdstirMraidViewがWindowに追加される際に自動�
 
 ## -initWithAdSize:origin:media:spot:
 親ビューに対する位置を指定して初期化を行います。  
-広告サイズについては[[こちら|]]をご覧ください。
+広告サイズについては[[こちら|https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5#%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%BA%83%E5%91%8A%E3%82%B5%E3%82%A4%E3%82%BA]]をご覧ください。
 
 ```objc
 - (instancetype)initWithAdSize:(AdstirAdSize)size origin:(CGPoint)origin media:(NSString *)media spot:(NSUInteger)spot
