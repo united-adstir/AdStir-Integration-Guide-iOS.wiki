@@ -1,4 +1,4 @@
-ネイティブ広告のレスポンスオブジェクトです。
+ネイティブ広告のレスポンスクラスです。
 
 # Properties
 * [[title|AdstirNativeAdResponse-Class-Reference#title]]
