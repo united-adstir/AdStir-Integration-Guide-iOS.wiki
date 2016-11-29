@@ -6,8 +6,8 @@
 ## ネイティブ広告
 
 * [[AdstirNativeAd|AdstirNativeAd-Class-Reference]]
-* [[AdstirNativeAdResponse|AdstirNativeAdResponse-Class-Reference]]
 * [[AdstirNativeAdDelegate|AdstirNativeAdDelegate-Protocol-Reference]]
+* [[AdstirNativeAdResponse|AdstirNativeAdResponse-Class-Reference]]
 * [[AdstirLoadImageDeledateDelegate|AdstirLoadImageDeledate-Protocol-Reference]]
 * [[AdstirLoadSmallImageDeledateDelegate|AdstirLoadSmallImageDeledate-Protocol-Reference]]
 
