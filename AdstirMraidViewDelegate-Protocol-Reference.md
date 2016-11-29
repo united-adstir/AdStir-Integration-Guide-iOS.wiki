@@ -1,0 +1,62 @@
+バナー広告のデリゲートです。
+
+# Instance Methods
+* [[-adstirMraidViewWillPresentScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirMraidViewWillPresentScreen]]
+* [[-adstirMraidViewDidPresentScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewdidpresentscreen
+* [[-adstirMraidViewWillDismissScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwilldismissscreen
+* [[-adstirMraidViewWillLeaveApplication:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwillleaveapplication
+
+***
+
+## -adstirMraidViewWillPresentScreen:
+広告が表示される前に呼び出されます。
+
+```objc
+- (void)adstirMraidViewWillPresentScreen:(AdstirMraidView *)mraidView;
+```
+
+### Parameters
+* _mraidView_
+    * バナー広告
+
+***
+
+## -adstirMraidViewDidPresentScreen:
+広告が表示された後に呼び出されます。
+
+```objc
+- (void)adstirMraidViewDidPresentScreen:(AdstirMraidView *)mraidView;
+```
+
+### Parameters
+* _mraidView_
+    * バナー広告
+
+***
+
+## -adstirMraidViewWillDismissScreen:
+広告が閉じられる前に呼び出されます。
+
+```objc
+- (void)adstirMraidViewWillDismissScreen:(AdstirMraidView *)mraidView;
+```
+
+### Parameters
+* _mraidView_
+    * バナー広告
+
+***
+
+## -adstirMraidViewWillLeaveApplication:
+広告がクリックされ、遷移する前に呼び出されます。
+
+```objc
+- (void)adstirMraidViewWillLeaveApplication:(AdstirMraidView *)mraidView;
+```
+
+### Parameters
+* _mraidView_
+    * バナー広告
+
+***
+
