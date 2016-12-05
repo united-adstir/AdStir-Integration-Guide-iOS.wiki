@@ -187,4 +187,12 @@ class ViewController: UIViewController, GADBannerViewDelegate {
   - 320x100
   - 300x250
 
-### 更新履歴
+## よくある質問
+### AppStoreの審査が通りません
+古いバージョンの`GoogleMobileAds.framework`をご利用の場合、下記のようなメッセージが来る場合があります。  
+担当者から最新のSDKを受け取っていただくか、[こちら](https://firebase.google.com/docs/admob/ios/download?hl=en)から最新のSDKをダウンロードしていただき、`GoogleMobileAds.framework`を差し替えてください。
+```
+This app attempts to access privacy-sensitive data without a usage description.
+The app's Info.plist must contain an NSCalendarsUsageDescription key 
+with a string value explaining to the user how the app uses this data. 
+```
