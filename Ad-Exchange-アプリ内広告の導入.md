@@ -54,6 +54,15 @@ AdStirのSDKを呼び出すためにはこの設定が必須となり、設定�
 1. 組み込む対象の全てのビルドターゲットに、同じ設定を行います  
 もしくは、この設定はプロジェクト単位で設定することも可能です
 
+### Amazonモバイル広告を利用される場合
+Amazonモバイル広告はEventKit.frameworkを使用しているため、Xcode8で作成したアプリを申請する際に`NSCalendarsUsageDescription`キーの記述が必要になります。  
+Amazonモバイル広告を利用される場合はInfo.plistに下記の記述をお願いいたします。
+
+```
+<key>NSCalendarsUsageDescription</key>
+<string>APP would like to schedule events on your calendar.</string>
+```
+
 ## 広告の設置
 
 ### SDKの実装
