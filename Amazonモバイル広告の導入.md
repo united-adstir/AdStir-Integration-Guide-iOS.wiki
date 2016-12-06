@@ -35,7 +35,7 @@ JavaScriptCore.framework|Required
 `CoreLocation.framework`を追加しても、エンドユーザー様に無断で位置情報を取得することはございません。
 
 ## Info.plistの変更
-Amazonモバイル広告はEventKit.frameworkを使用しているため、Xcode8以降でビルドしたアプリを申請する際、`NSCalendarsUsageDescription`キーの記述が必要になります。  
+EventKit.frameworkをリンクする場合、XCode8以降でビルドしたアプリを申請する際に、Info.plistにPrivacy - Calendars Usage Description(NSCalendarsUsageDescription)キーを追加し、使用理由を説明する必要があります。  
 Amazonモバイル広告を利用される場合はInfo.plistに下記の記述をお願いいたします。
 ```xml
 <key>NSCalendarsUsageDescription</key>
