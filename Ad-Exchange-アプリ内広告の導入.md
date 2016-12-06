@@ -12,14 +12,6 @@ iOS 6.0 以上
 1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
 1. `Finish`をクリックします。
 
-### Amazonモバイル広告を利用される場合
-
-1. `AmazonAds.framework`、`libAdstirAdsMediationAdapter-Amazon.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
-1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
-1. `Finish`をクリックします。
-1. [[ATSを無効化|App Transport Security(ATS)への対応#ats%E3%81%AE%E7%84%A1%E5%8A%B9%E5%8C%96%E9%9D%9E%E6%8E%A8%E5%A5%A8]]します。
-
 ## 依存Framework/Libraryの追加
 
 名前|ステータス
@@ -29,19 +21,6 @@ GLKit.framework|Required
 SafariServices.framework|Optional
 
 iOS 10以降では、CoreMotionをリンクする場合、Info.plistに`Privacy - Motion Usage Description`(`NSMotionUsageDescription`)キーを追加し、使用理由を説明する必要があります。
-
-### Amazonモバイル広告を利用される場合
-
-**Amazonモバイル広告は、Bitcodeに対応しておりませんので、ご注意下さい。**
-
-名前|ステータス
-----|----
-CoreLocation.framework|Required
-EventKit.framework|Required
-EventKitUI.framework|Required
-JavaScriptCore.framework|Required
-
-`CoreLocation.framework`を追加しても、エンドユーザー様に無断で位置情報を取得することはございません。
 
 ## ビルド設定の変更
 
@@ -54,14 +33,8 @@ AdStirのSDKを呼び出すためにはこの設定が必須となり、設定�
 1. 組み込む対象の全てのビルドターゲットに、同じ設定を行います  
 もしくは、この設定はプロジェクト単位で設定することも可能です
 
-### Amazonモバイル広告を利用される場合
-Amazonモバイル広告はEventKit.frameworkを使用しているため、Xcode8で作成したアプリを申請する際に`NSCalendarsUsageDescription`キーの記述が必要になります。  
-Amazonモバイル広告を利用される場合はInfo.plistに下記の記述をお願いいたします。
-
-```
-<key>NSCalendarsUsageDescription</key>
-<string>APP would like to schedule events on your calendar.</string>
-```
+## Amazonモバイル広告を利用される場合
+[[こちら|Amazonモバイル広告の導入]]をご覧ください。
 
 ## 広告の設置
 
@@ -198,7 +171,7 @@ class ViewController: UIViewController, GADBannerViewDelegate {
 
 ## よくある質問
 ### AppStoreの審査が通りません
-古いバージョンの`GoogleMobileAds.framework`をご利用の場合、下記のようなメッセージが来る場合があります。  
+v2.7.1以前にバンドルされている`GoogleMobileAds.framework`をご利用の場合、下記のようなメッセージが来る場合があります。  
 担当者から最新のSDKを受け取っていただくか、[こちら](https://firebase.google.com/docs/admob/ios/download?hl=en)から最新のSDKをダウンロードしていただき、`GoogleMobileAds.framework`を差し替えてください。
 ```
 This app attempts to access privacy-sensitive data without a usage description.
