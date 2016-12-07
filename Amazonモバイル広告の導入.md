@@ -11,7 +11,8 @@ iOS 8.0以降
 1. `Finish`をクリックします。
 
 ### v2.7.1以前のSDKをご利用の場合
-[[ATSを無効化|App Transport Security(ATS)への対応#ats%E3%81%AE%E7%84%A1%E5%8A%B9%E5%8C%96%E9%9D%9E%E6%8E%A8%E5%A5%A8]]します。
+Xcode 7以降で、v2.7.1以前のSDKをご利用の場合は、下記の手順を実施します。
+- [[ATSの無効化(非推奨)|App Transport Security(ATS)への対応#ats%E3%81%AE%E7%84%A1%E5%8A%B9%E5%8C%96%E9%9D%9E%E6%8E%A8%E5%A5%A8]]
 
 
 
