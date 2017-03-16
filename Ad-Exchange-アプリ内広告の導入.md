@@ -49,53 +49,56 @@ import UIKit
 import GoogleMobileAds
 
 class ViewController: UIViewController, GADBannerViewDelegate {
-    
     var bannerView: DFPBannerView!
-
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view, typically from a nib.
-
+        
         // ここでは、320x50サイズのバナー広告を表示します。
         // サイズについての詳細は、営業担当者からお知らせ致します。
-        bannerView = DFPBannerView.init(adSize: kGADAdSizeBanner, origin: CGPointMake(0.0, UIApplication.sharedApplication().statusBarFrame.size.height))
+        bannerView = DFPBannerView.init(adSize: kGADAdSizeBanner, origin: CGPoint(x:0.0, y:UIApplication.shared.statusBarFrame.size.height))
         bannerView.validAdSizes = [NSValueFromGADAdSize(kGADAdSizeBanner)]
-
+        
         // 実際に配信に使用するAd Unit IDは、営業担当者から別途お知らせ致します。
         // こちらはテスト用のIDになります。
         bannerView.adUnitID = "/34264398/united_adstir_sample_ios_87406"
         bannerView.rootViewController = self
-
+        
         // デリゲートは必要に応じて実装してください
         // See also: https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/ad-events
         bannerView.delegate = self
-
+        
         let request : DFPRequest! = DFPRequest.init()
-
-        bannerView.loadRequest(request)
-
+        
+        bannerView.load(request)
+        
         self.view.addSubview(bannerView)
     }
-
+    
     override func didReceiveMemoryWarning() {
         super.didReceiveMemoryWarning()
         // Dispose of any resources that can be recreated.
     }
-
+    
     deinit {
         self.bannerView.delegate = nil
         self.bannerView = nil
     }
-
+    
     // MARK: -
     // MARK: GADBannerViewDelegate
-
-    func adViewDidReceiveAd(bannerView: GADBannerView!) {
+    
+    func adViewDidReceiveAd(_ bannerView: GADBannerView!) {
         // 広告取得完了時の動作を実装
+        
+        NSLog("Loaded!")
+        NSLog("%@", bannerView.adNetworkClassName!)
     }
-
-    func adView(bannerView: GADBannerView!, didFailToReceiveAdWithError error: GADRequestError!) {
+    
+    func adView(_ bannerView: GADBannerView!, didFailToReceiveAdWithError error: GADRequestError!) {
         // 広告取得失敗時の動作を実装
+        NSLog("Failed!")
     }
 }
 ```
