@@ -24,7 +24,7 @@ iOS 6.1 以上、iOS8.0以降推奨
 
 フルスクリーン広告には、下記のネットワークが対応しています。
 
-ネットワーク|ATS|IPv6|Bitcode|容量\*
+ネットワーク|ATS|IPv6|Bitcode|iOS version|容量\*
 ---|---|---|---|---|---
 AppLovin|○|○|○|iOS7.0〜|420KB
 Vungle|○|○|○|iOS7.0〜|410KB
