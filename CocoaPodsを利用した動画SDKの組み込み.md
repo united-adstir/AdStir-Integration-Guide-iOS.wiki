@@ -27,7 +27,7 @@ platform :ios, '7.0'
 pod 'AdStir-Ads-SDK-VideoAdSDKBundled/<OPTION>', :path => '<PATH>'
 ```
 
-* \<PATH>には[SDKの準備](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/CocoaPods%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E5%8B%95%E7%94%BBSDK%E3%81%AE%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF#1-sdk%E3%81%AE%E6%BA%96%E5%82%99)で展開したフォルダを指定してください。
+* \<PATH>には[SDKの準備](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/CocoaPods%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E5%8B%95%E7%94%BBSDK%E3%81%AE%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF#1-sdk%E3%81%AE%E6%BA%96%E5%82%99)で展開したフォルダ(podspecファイルがあるフォルダ)を指定してください。
 * \<OPTION>は下記の表を参考にして指定してください。
 
 |\<OPTION>|説明|
