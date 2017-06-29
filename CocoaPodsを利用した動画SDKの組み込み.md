@@ -6,7 +6,7 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 
 ## 1. SDKの準備
 1. 管理画面から動画SDKをダウンロードしてください。
-2. 1. でダウンロードした圧縮ファイルを、組み込む対象の.xcodeprojファイルがあるディレクトリに展開してください。
+2. 1.でダウンロードした圧縮ファイルを、組み込む対象の.xcodeprojファイルがあるディレクトリに展開してください。
 
 ## 2. Podfileの作成
 
