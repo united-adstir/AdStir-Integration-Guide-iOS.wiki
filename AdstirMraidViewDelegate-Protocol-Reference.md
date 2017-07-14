@@ -9,7 +9,7 @@
 ***
 
 ## -adstirMraidViewWillPresentScreen:
-広告が表示される前に呼び出されます。
+エキスパンド広告が表示される前に呼び出されます。
 
 ```objc
 - (void)adstirMraidViewWillPresentScreen:(AdstirMraidView *)mraidView;
@@ -22,7 +22,7 @@
 ***
 
 ## -adstirMraidViewDidPresentScreen:
-広告が表示された後に呼び出されます。
+エキスパンド広告が表示された後に呼び出されます。
 
 ```objc
 - (void)adstirMraidViewDidPresentScreen:(AdstirMraidView *)mraidView;
@@ -35,7 +35,7 @@
 ***
 
 ## -adstirMraidViewWillDismissScreen:
-広告が閉じられる前に呼び出されます。
+エキスパンド広告が閉じられる前に呼び出されます。
 
 ```objc
 - (void)adstirMraidViewWillDismissScreen:(AdstirMraidView *)mraidView;
