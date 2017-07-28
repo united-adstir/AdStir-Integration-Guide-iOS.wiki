@@ -127,7 +127,7 @@ class ViewController: UIViewController, GADBannerViewDelegate {
 
     // 実際に配信に使用するAd Unit IDは、営業担当者から別途お知らせ致します。
     // こちらはテスト用のIDになります。
-    bannerView.adUnitID = @"/34264398/united_adstir_sample_ios_87406";
+    bannerView.adUnitID = @"/34264398/adstir_5358_39604_130929";
     bannerView.rootViewController = self;
     // デリゲートは必要に応じて実装してください
     // See also: https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/ad-events
