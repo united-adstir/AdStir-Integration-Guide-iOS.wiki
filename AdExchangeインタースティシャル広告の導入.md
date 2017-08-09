@@ -26,18 +26,16 @@ iOS 6.1 以上、iOS8.0以降推奨
 
 ネットワーク|ATS|IPv6|Bitcode|iOS version|容量\*
 ---|---|---|---|---|---
-AppLovin|○|○|○|iOS7.0〜|420KB
-Vungle|○|○|○|iOS7.0〜|410KB
-i-mobile|○|○|○|iOS6.1〜|110KB
-Maio|○|○|○|iOS6.1〜|170KB
+AppLovin|○|○|○|iOS 7.0〜|420KB
+Vungle|○|○|○|iOS 7.0〜|410KB
+i-mobile|○|○|○|iOS 6.1〜|110KB
+Maio|○|○|○|iOS 6.1〜|170KB
+MoPub|○|○|○|iOS 7.0〜|720KB
+
 
 \* 容量は、提携ネットワークのSDKと、メディエーションアダプタを追加したときに増加する概算容量です。  
 (Xcode標準設定のarmv7およびarm64アーキテクチャを使用する場合を想定しています。)  
 Bitcodeが利用可能な場合、端末にダウンロードされるサイズは更に減少します。
-
-Xcode 7以降で、ATS対応が未完了のネットワークを利用する場合には、下記の手順を実施します。
-
-- [[App Transport Security(ATS)への対応]]
 
 ## 案件切れ時カスタムネットワーク表示機能
 
@@ -87,12 +85,18 @@ i-mobile様の管理画面にて、「フルスクリーン/インステ(800x120
 
 名前|ステータス
 ----|----
-EventKit.framework|Required
-MessageUI.framework|Required
+CoreMotion.framework\*|Required
+CoreGraphics.framework|Required
 MediaPlayer.framework|Required
+MessageUI.framework|Required
 Social.framework|Required
+StoreKit.framework|Required
 libz1.2.5.tbd|Required
 WebKit.framework|Optional
+ImageIO.framework|Required
+libc++.tbd|Required
+
+\* CoreMotion.frameworkはTapJoyを利用する際に設定してください。 
 
 ### SDKの実装
 #### Swift
