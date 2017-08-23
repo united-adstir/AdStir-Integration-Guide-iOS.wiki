@@ -5,7 +5,7 @@ iOS 7.0以降
 バンドル版の入手は、担当または[お問い合わせフォーム](https://ja.ad-stir.com/contact "お問い合わせフォーム")よりご連絡ください。
 
 ## プロジェクトへのSDKの追加
-1. `AmazonAds.framework`、`libAdstirAdsMediationAdapter-MoPub.a`、`MoPub.bundle`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+1. `libAdstirAdsMediationAdapter-MoPub.a`、`MoPub.bundle`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
 1. `Copy items if needed`にチェックを入れます。
 1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
 1. `Finish`をクリックします。
