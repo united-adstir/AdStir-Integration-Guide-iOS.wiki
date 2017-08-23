@@ -25,9 +25,6 @@ MoPub広告を利用するためには、この設定が必須となり、設定
 名前|ステータス
 ----|----
 CoreGraphics.framework|Required
-CoreLocation.framework|Required
 MediaPlayer.framework|Required
 StoreKit.framework|Required
 Webkit.framework|Optional
-
-`CoreLocation.framework`を追加しても、エンドユーザー様に無断で位置情報を取得することはございません。
