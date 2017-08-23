@@ -8,7 +8,7 @@ Before MoPub Ad integration, please contact your account manager or contact from
 
 ## Add MoPub SDK to project
 
-1. Drag & drop `AmazonAds.framework`、`libAdstirAdsMediationAdapter-MoPub.a`、`MoPub.bundle`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+1. Drag & drop `AmazonAds.framework`、`libAdstirAdsMediationAdapter-MoPub.a`、`MoPub.bundle` to project.
 1. Check `Copy items if needed`.
 1. Select target from `Add to targets` box.
 1. Press `Finish`.
@@ -27,7 +27,7 @@ Before MoPub Ad integration, please contact your account manager or contact from
 Name|Required
 ----|----
 CoreGraphics.framework|Required
-CoreLocation.framework|Required
+CoreLocation.framework|Optional
 MediaPlayer.framework|Required
 StoreKit.framework|Required
 Webkit.framework|Optional
