@@ -12,6 +12,10 @@ iOS 6.0 or later.
 
 Please see [[Initial Setting|Initial-Setting]].
 
+### For MoPub Ads integration
+
+Please see [[MoPub-Ad-integration]].
+
 ## Integration
 
 ### Objective-C
