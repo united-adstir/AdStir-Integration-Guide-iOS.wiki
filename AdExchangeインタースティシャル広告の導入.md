@@ -24,14 +24,16 @@ iOS 6.1 以上、iOS8.0以降推奨
 
 フルスクリーン広告には、下記のネットワークが対応しています。
 
-ネットワーク|ATS|IPv6|Bitcode|iOS version|容量\*
+ネットワーク|ATS|IPv6|Bitcode\*|iOS version|容量\*
 ---|---|---|---|---|---
 AppLovin|○|○|○|iOS 7.0〜|420KB
 Vungle|○|○|○|iOS 7.0〜|410KB
 i-mobile|○|○|○|iOS 6.1〜|110KB
 Maio|○|○|○|iOS 6.1〜|170KB
 MoPub|○|○|○|iOS 7.0〜|720KB
+Nend|○|○|○|iOS 8.1〜|500KB
 
+\* SDK 2.9.3ではBitcodeに対応しておりませんので、Bitcodeを用いる場合は別のバージョンをご利用ください。
 
 \* 容量は、提携ネットワークのSDKと、メディエーションアダプタを追加したときに増加する概算容量です。  
 (Xcode標準設定のarmv7およびarm64アーキテクチャを使用する場合を想定しています。)  
