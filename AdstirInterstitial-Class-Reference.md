@@ -8,6 +8,7 @@
 ***
 
 ## +prepareWithMedia:spots:
+(__deprecated__)
 広告の初期化を行います。
 
 ```objc
