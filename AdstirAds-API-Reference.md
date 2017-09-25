@@ -11,6 +11,10 @@
 * [[AdstirLoadImageDeledateDelegate|AdstirLoadImageDeledate-Protocol-Reference]]
 * [[AdstirLoadSmallImageDeledateDelegate|AdstirLoadSmallImageDeledate-Protocol-Reference]]
 
+## 動画視聴型インセンティブ広告及び全画面インタースティシャル広告の初期化
+
+* [[AdstirVideoAds|AdstirVideoAds-Class-Reference]]
+
 ## 動画視聴型インセンティブ広告
 
 * [[AdstirVideoReward|AdstirVideoReward-Class-Reference]]
