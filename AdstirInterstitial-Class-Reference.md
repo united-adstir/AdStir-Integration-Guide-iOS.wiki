@@ -1,13 +1,13 @@
 全画面インタースティシャル広告を呼び出すためのクラスです。
 
 # Class Methods
-* [[+prepareWithMedia:spots:|AdstirInterstitial-Class-Reference#preparewithmediaspots]]
+* ~~[[+prepareWithMedia:spots:|AdstirInterstitial-Class-Reference#preparewithmediaspots]]~~ 
 * [[+setTestModeEnabled:|AdstirInterstitial-Class-Reference#settestmodeenabled]]
 * [[+testModeEnabled|AdstirInterstitial-Class-Reference#testmodeenabled]]
 
 ***
 
-## +prepareWithMedia:spots:
+## ~~+prepareWithMedia:spots:~~ 
 (__deprecated__)
 広告の初期化を行います。
 
