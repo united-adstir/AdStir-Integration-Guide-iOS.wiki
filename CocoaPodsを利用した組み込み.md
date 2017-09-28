@@ -1,4 +1,4 @@
-AdStirのSDKは、CocoaPodsを利用した組み込みにも対応しております。
+adstirのSDKは、CocoaPodsを利用した組み込みにも対応しております。
 
 CocoaPodsのインストール方法、使い方は、下記の公式ガイドも併せてご覧下さい。  
 http://guides.cocoapods.org/using/using-cocoapods.html
@@ -13,9 +13,9 @@ $ pod init
 
 ## 2. Podfileの編集
 
-任意のエディタでPodfileを開き、下記の様にAdStir SDKについての記述を追記します。  
+任意のエディタでPodfileを開き、下記の様にadstir SDKについての記述を追記します。  
 platformの行は、プロジェクトに応じて適宜設定してください。  
-※AdStirのSDKは、iOS 6.0以降でのみ動作します。
+※adstirのSDKは、iOS 6.0以降でのみ動作します。
 
 ```ruby
 # Uncomment the next line to define a global platform for your project
@@ -39,7 +39,7 @@ end
 
 ## 3. SDKのインストール
 
-新規でAdStirのSDKを追加する場合は、下記のコマンドを実行します。
+新規でadstirのSDKを追加する場合は、下記のコマンドを実行します。
 
 ```bash
 $ pod install
