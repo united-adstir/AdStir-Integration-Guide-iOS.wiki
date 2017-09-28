@@ -6,11 +6,44 @@ iOS 6.0 以上
 
 ## プロジェクトへのSDKの追加
 
+### CocoaPodsの利用(推奨)
+
+CocoaPodsを利用すると、adstir SDKを簡単プロジェクトに追加できます。
+まだCocoaPodsを利用されていない場合は、[CocoaPodsのサイト](https://cocoapods.org/)をご覧頂き、導入してください。
+
+既存、もしくは新規に生成したPodfileを開き、下段の2行を追加し、adstir SDKを利用するように設定します。
+
+```ruby
+platform :ios, "6.0"
+
+# 省略
+
+pod 'AdStir-Ads-SDK'
+pod 'AdStir-Ads-SDK/AdMobMediationAdapter'
+```
+
+新規にadstir SDKを追加する場合は、下記のターミナルアプリケーションを開き、プロジェクトのディレクトリコマンドを実行します。
+
+```shell
+$ pod install
+```
+
+adstir SDKを更新、または削除する場合は、下記のコマンドを実行します。
+
+```shell
+$ pod update
+```
+
+新規にCocoaPodsを導入した場合、`プロジェクト名`.xcworkspaceというファイルが生成されますので、今までのプロジェクトファイルではなく、こちらのファイルを開いて開発を進めてください。
+すでに利用していた場合は、引き続き開発を進めてください。
+
+### 手動でのプロジェクトへの追加
+
 以前のバージョンのSDKを利用されている場合は、必ず関連するファイルを全て削除してください。
 
 1. `GoogleMobileAds.framework`、`AdstirAds.framework`、`libAdMobMediationAdapter-AdstirAds.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
 1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
+1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
 1. `Finish`をクリックします。
 
 ## 依存Framework/Libraryの追加
@@ -30,7 +63,7 @@ iOS 10以降では、CoreMotionをリンクする場合、Info.plistに`Privacy 
 1. `Build Target“タブを選択します
 1. 画面右側の検索窓に`Other Linker Flags`と入力し、検索します
 1. `Other Linker Flags`欄に、`-ObjC`と設定します  
-AdStirのSDKを呼び出すためにはこの設定が必須となり、設定がされていない場合は、案件切れ扱いとなってしまいます
+adstirのSDKを呼び出すためにはこの設定が必須となり、設定がされていない場合は、案件切れ扱いとなってしまいます
 1. 組み込む対象の全てのビルドターゲットに、同じ設定を行います  
 もしくは、この設定はプロジェクト単位で設定することも可能です
 
