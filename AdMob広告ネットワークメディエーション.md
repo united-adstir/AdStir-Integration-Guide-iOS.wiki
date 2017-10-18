@@ -20,7 +20,7 @@ RTBのみ使用する場合は以下のように設定します。
 * Class Name : MediationAdapterAdStirRTB
 * Parameter : adstirメディアID,AdStir枠No （例: MEDIA-XXXXX,1 ）
 
-ネイティブアドバンス広告を使用する場合は以下のように設定します。
+ネイティブ広告を使用する場合は以下のように設定します。
 
 * Lavel : adstir_native(例)
 * Class Name : AdstirAdsCustomEventNativeAd
