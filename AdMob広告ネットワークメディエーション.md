@@ -6,6 +6,9 @@ iOS 6.0 以上
 
 [初期設定](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)に従って、設定してください。
 
+### MoPub広告を利用される場合
+[[こちら|MoPub広告の導入]]をご覧ください。
+
 ## AdMob設定
 
 AdMobに管理画面では以下のように設定します。
