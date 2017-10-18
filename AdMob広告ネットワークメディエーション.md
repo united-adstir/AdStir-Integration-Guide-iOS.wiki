@@ -10,15 +10,21 @@ iOS 6.0 以上
 
 AdMobに管理画面では以下のように設定します。
 
-* Label : AdStir
+* Label : adstir
 * Class Name : MediationAdapterAdstirWebview
-* Parameter : AdStirメディアID,AdStir枠No （例: MEDIA-XXXXX,1）
+* Parameter : adstirメディアID,AdStir枠No （例: MEDIA-XXXXX,1）
 
 RTBのみ使用する場合は以下のように設定します。
 
-* Label : AdStir RTB(例)
+* Label : adstir RTB(例)
 * Class Name : MediationAdapterAdStirRTB
-* Parameter : AdStirメディアID,AdStir枠No （例: MEDIA-XXXXX,1 ）
+* Parameter : adstirメディアID,AdStir枠No （例: MEDIA-XXXXX,1 ）
+
+ネイティブアドバンス広告を使用する場合は以下のように設定します。
+
+* Lavel : adstir_native(例)
+* Class Name : AdstirAdsCustomEventNativeAd
+* Parameter : adstirメディアID,AdStir枠No （例: MEDIA-XXXXX,1 ）
 
 ## 広告の掲載
 
