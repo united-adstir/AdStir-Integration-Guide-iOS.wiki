@@ -1,5 +1,3 @@
-## DFPの枠Noの確認方法
-
 1. 管理画面にログインし、対象アプリ名のDFPで実装する枠の「タグ/SDK」を選択してください。
 ![管理画面](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/images/DFP_menu.png)
 
