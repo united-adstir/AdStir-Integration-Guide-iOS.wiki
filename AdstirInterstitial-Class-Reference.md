@@ -11,6 +11,8 @@
 (__deprecated__)
 広告の初期化を行います。
 
+こちらのメソッドの代わりに[[こちら|AdstirVideoAds-Class-Reference#preparewithmediaspots]]をご利用ください
+
 ```objc
 + (void)prepareWithMedia:(NSString *)media spots:(NSArray *)spots
 ```

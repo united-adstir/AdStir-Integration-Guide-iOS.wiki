@@ -29,6 +29,11 @@ RTBのみ使用する場合は以下のように設定します。
 * Class Name : AdstirAdsCustomEventNativeAd
 * Parameter : adstirメディアID,AdStir枠No （例: MEDIA-XXXXX,1 ）
 
+### ネイティブ広告を使用時の注意
+
+adstirのネイティブ広告レスポンスは`GADNativeAppInstallAdLoaderDelegate`でのみ返されます。
+GADAdLoaderを初期化する際に、`adType`パラメータに`kGADAdLoaderAdTypeNativeAppInstall`を含めてください。
+
 ## 広告の掲載
 
 AdMobのスタートガイドに従って、導入してください。
