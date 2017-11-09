@@ -13,7 +13,7 @@ SDK 2.10.0以降の動画リワード広告と、AdExcahngeインタースティ
 
 1. `GoogleMobileAds.framework`、`AdstirAds.framework`、`libAdMobMediationAdapter-AdstirAds.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
 1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
+1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
 1. `Finish`をクリックします。
 
 ## 提携ネットワークのライブラリの追加
@@ -22,7 +22,7 @@ SDK 2.10.0以降の動画リワード広告と、AdExcahngeインタースティ
 
 1. 提携ネットワークのディレクトリを、プロジェクト内の任意の箇所にドラッグ&ドロップします。
 1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
+1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
 1. `Finish`をクリックします。
 
 ### 対応提携ネットワークについて
@@ -37,6 +37,7 @@ i-mobile|○|○|○|iOS 6.1〜|110KB
 Maio|○|○|○|iOS 6.1〜|170KB
 MoPub|○|○|○|iOS 7.0〜|720KB
 Nend|○|○|○|iOS 8.1〜|500KB
+AdCorsa|○|○|○|iOS 7.0〜|1200KB
 
 \* SDK 2.9.3ではBitcodeに対応しておりませんので、Bitcodeを用いる場合は別のバージョンをご利用ください。
 
@@ -55,7 +56,7 @@ i-mobile様の管理画面にて、「フルスクリーン/インステ(800x120
 ※ v2.0.23以降のSDKが必要になります。
 
 本機能では、パブリッシャー様での特別な実装は必要無く、プロジェクトに各社様のSDKが組み込まれていれば、自動的に広告が表示されます。  
-表示する広告枠の設定は、AdStirの管理画面のカスタム設定から行うことが出来ます。  
+表示する広告枠の設定は、adstirの管理画面のカスタム設定から行うことが出来ます。  
 各社様の管理画面から広告枠をご登録いただき、SDK用パラメータの設定をお願い致します。  
 なお、カスタムネットワークを利用する場合には、個別のアドネットワーク様とご契約いただく必要がございます。  
 
@@ -101,6 +102,7 @@ libz1.2.5.tbd|Required
 WebKit.framework|Optional
 ImageIO.framework|Required
 libc++.tbd|Required
+UIKit.framework|Required
 
 \* CoreMotion.frameworkはTapJoyを利用する際に設定してください。 
 
