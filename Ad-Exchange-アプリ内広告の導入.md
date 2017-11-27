@@ -4,6 +4,12 @@ iOS 6.0 以上
 (Amazonモバイル広告は、iOS 8.0以降のみ対応)
 (MoPub広告は、iOS 7.0以降のみ対応)
 
+### iPhoneXへの対応について
+
+以下のリンクを参考に、バナー広告をSafe Area内に表示していただくようお願いします。
+
+https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/x-ad-rendering
+
 ## プロジェクトへのSDKの追加
 
 ### CocoaPodsの利用(推奨)
