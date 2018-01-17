@@ -1,4 +1,4 @@
-バナー広告のデリゲートです。
+バナー広告とスワイプインタースティシャル広告のデリゲートです。
 
 # Instance Methods
 * [[-adstirMraidViewWillPresentScreen:|AdstirMraidViewDelegate-Protocol-Reference#-adstirmraidviewwillpresentscreen]]
@@ -49,6 +49,7 @@
 
 ## -adstirMraidViewWillLeaveApplication:
 広告がクリックされ、遷移する前に呼び出されます。
+`スワイプインタースティシャル広告はこちらのDelegateのみ呼び出されます。`
 
 ```objc
 - (void)adstirMraidViewWillLeaveApplication:(AdstirMraidView *)mraidView;

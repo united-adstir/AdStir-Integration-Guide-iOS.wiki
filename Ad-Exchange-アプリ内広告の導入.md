@@ -2,7 +2,7 @@
 
 iOS 6.0 以上
 (Amazonモバイル広告は、iOS 8.0以降のみ対応)
-(MoPub広告は、iOS 7.0以降のみ対応)
+(MoPub広告は、iOS 8.0以降のみ対応)
 
 ### iPhoneXへの対応について
 

@@ -3,6 +3,12 @@
 * [[AdstirMraidView|AdstirMraidView-Class-Reference]]
 * [[AdstirMraidViewDelegate|AdstirMraidViewDelegate-Protocol-Reference]]
 
+## スワイプインタースティシャル広告
+
+* [[AdstirFullscreenView|AdstirFullscreenView-Class-Reference]]
+* [[AdstirMraidViewDelegate|AdstirMraidViewDelegate-Protocol-Reference]]
+  * スワイプインタースティシャル広告はバナー広告と同じDelegateを利用できます。
+
 ## ネイティブ広告
 
 * [[AdstirNativeAd|AdstirNativeAd-Class-Reference]]
