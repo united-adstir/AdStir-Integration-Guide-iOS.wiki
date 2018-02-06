@@ -29,15 +29,18 @@ SDK 2.10.0以降の動画リワード広告と、AdExcahngeインタースティ
 
 フルスクリーン広告には、下記のネットワークが対応しています。
 
-ネットワーク|ATS|IPv6|Bitcode\*|iOS version|容量\*
+ネットワーク|ATS|IPv6|Bitcode\*|iOS version|容量\*
 ---|---|---|---|---|---
 AppLovin|○|○|○|iOS 7.0〜|420KB
 Vungle|○|○|○|iOS 7.0〜|410KB
 i-mobile|○|○|○|iOS 6.1〜|110KB
-Maio|○|○|○|iOS 6.1〜|170KB
+Maio|○|○|○\*|iOS 6.1〜|180KB
 MoPub|○|○|○|iOS 8.0〜|720KB
 Nend|○|○|○|iOS 8.1〜|500KB
 AdCorsa|○|○|○|iOS 7.0〜|1200KB
+Mobvista|○|○|○|iOS 7.0〜|1800KB
+
+\* v2.11.1以降にバンドルされているmaio SDKは、Xcode9未満ではBitcodeはご利用いただけません。Xcode9未満をご利用の方は、営業担当者へご連絡いただくか、[お問い合わせ](https://ja.ad-stir.com/contact "お問い合わせ")ください。
 
 \* SDK 2.9.3ではBitcodeに対応しておりませんので、Bitcodeを用いる場合は別のバージョンをご利用ください。
 
