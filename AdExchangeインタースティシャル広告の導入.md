@@ -106,8 +106,11 @@ WebKit.framework|Optional
 ImageIO.framework|Required
 libc++.tbd|Required
 UIKit.framework|Required
+libsqlite3.tbd|Required
+CoreLocation.framework\*|Required
 
 \* CoreMotion.frameworkはTapJoyを利用する際に設定してください。 
+\* CoreLocation.frameworkはMobvistaを利用する際に設定してください。 
 
 ### SDKの実装
 #### Swift
