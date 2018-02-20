@@ -18,9 +18,9 @@ $ pod init
 
 ## 3. Podfileの編集
 
-任意のエディタでPodfileを開き、下記の様にAdStir SDKについての記述を追記します。  
+任意のエディタでPodfileを開き、下記の様にadstir SDKについての記述を追記します。  
 platformの行は、プロジェクトに応じて適宜設定してください。  
-※AdStirのSDKは、iOS 6.1以降でのみ動作します。
+※adstirのSDKは、iOS 6.1以降でのみ動作します。
 
 ```
 platform :ios, '7.0'
