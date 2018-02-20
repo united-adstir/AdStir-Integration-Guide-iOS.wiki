@@ -1,5 +1,5 @@
 ## 対応OS
-iOS 8.0以降
+iOS 6.1以降
 
 ## SDKの準備
 IMobileのSDKは、VideoAdSDKBundledのパッケージに同梱されております。  
