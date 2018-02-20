@@ -19,7 +19,7 @@ pod 'AdStir-Ads-SDK-VideoAdSDKBundled/AppLovin', :path => 'AdstirAdsSdkiOS-X.X.X
 ## CocoaPodsを利用せず組み込む場合
 
 ### プロジェクトへのSDKの追加
-1. `AdCorsa`フォルダを、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+1. `AppLovin`フォルダを、プロジェクト内の任意の箇所にドラッグ&ドロップします。
 1. `Copy items if needed`にチェックを入れます。
 1. `Add to targets`欄で、`AppLovin`を利用するすべてのターゲットにチェックを入れます。
 1. `Finish`をクリックします。
