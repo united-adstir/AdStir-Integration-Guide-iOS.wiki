@@ -17,12 +17,6 @@ AdMobに管理画面では以下のように設定します。
 * Class Name : MediationAdapterAdstirWebview
 * Parameter : adstirメディアID,AdStir枠No （例: MEDIA-XXXXX,1）
 
-RTBのみ使用する場合は以下のように設定します。
-
-* Label : adstir RTB(例)
-* Class Name : MediationAdapterAdStirRTB
-* Parameter : adstirメディアID,AdStir枠No （例: MEDIA-XXXXX,1 ）
-
 ネイティブ広告を使用する場合は以下のように設定します。
 
 * Lavel : adstir_native(例)
