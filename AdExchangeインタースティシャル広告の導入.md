@@ -8,91 +8,41 @@ adstir SDK 2.12.0未満をお使いの場合はiOS 6.1以上の端末に配信�
 SDK 2.10.0以降の動画リワード広告と、AdExcahngeインタースティシャル広告をアプリ内で併用した場合、広告の再生ができない場合がございます。
 動画リワード広告とAdExcahngeインタースティシャル広告を併用なさる場合は、[こちら](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/DFP%E3%81%AE%E6%9E%A0No%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%96%B9%E6%B3%95)より、Ad Unit IDに紐づくadstirの枠Noを同時に初期化をするようにお願いします。
 
-## プロジェクトへのSDKの追加
+## 初期設定
 
-以前のバージョンのSDKを利用されている場合は、必ず関連するファイルを全て削除してください。
+### adstir SDKを導入する
 
-1. `GoogleMobileAds.framework`、`AdstirAds.framework`、`libAdMobMediationAdapter-AdstirAds.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
-1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
-1. `Finish`をクリックします。
+[[初期設定|初期設定]]をご覧になり、adstir SDKをプロジェクトへ導入してください。
+__対応提携ネットワークを導入する場合は[[こちら|対応提携ネットワークについて#各広告ネットワークの導入]]を参考に対応提携ネットワークを導入してください。__
 
-## 対応提携ネットワークのライブラリの追加
+### GoogleMobileAdsを導入する
 
-配布パッケージ内にある対応提携ネットワーク名のディレクトリを、プロジェクト内の任意のドラッグ&ドロップすることで追加ができます。
+adstir SDKと、対応提携ネットワークを導入後、以下の手順でGoogleMobileAdsを導入します。
 
-1. 対応提携ネットワークのディレクトリを、プロジェクト内の任意の箇所にドラッグ&ドロップします。
-1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
-1. `Finish`をクリックします。
+* 手動でSDKを導入していた場合
+  1. `GoogleMobileAds.framework`、`libAdMobMediationAdapter-AdstirAds.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+  1. `Copy items if needed`にチェックを入れます。
+  1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
+  1. `Finish`をクリックします。
 
-### 対応提携ネットワークについて
+* CocoaPodsを利用して導入していた場合
+  * `pod 'AdStir-Ads-SDK-VideoAdSDKBundled/AdMob-MediationAdapter', :path => 'AdstirAdsSdkiOS-x.x.x-VideoAdSDKBundled'` を追加します。
 
-[[対応提携ネットワークについて|対応提携ネットワークについて]]のページをご覧ください。
+CocoaPodsの例
+```
+# Uncomment the next line to define a global platform for your project
+platform :ios, "8.0"
+pod 'AdStir-Ads-SDK-VideoAdSDKBundled/All-Interstitial', :path => 'AdstirAdsSdkiOS-x.x.x-VideoAdSDKBundled'
+pod 'AdStir-Ads-SDK-VideoAdSDKBundled/AdMob-MediationAdapter', :path => 'AdstirAdsSdkiOS-x.x.x-VideoAdSDKBundled'
+target 'projectname' do
+  # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
+  # use_frameworks!
 
-## 案件切れ時カスタムネットワーク表示機能
+  # Pods for projectname
 
-フルスクリーン広告では、対応提携ネットワークの広告が案件切れした際、カスタムネットワークの広告を自動的に表示する機能がございます。  
-現在、この機能は下記の広告ネットワークが対応しております。
+end
+```
 
-- i-mobile  
-6月27日にリリースされました、「フルスクリーンAD」にも対応しております。  
-i-mobile様の管理画面にて、「フルスクリーン/インステ(800x1200)」のサイズで広告枠を作成してください。  
-※ v2.0.23以降のSDKが必要になります。
-
-本機能では、パブリッシャー様での特別な実装は必要無く、プロジェクトに各社様のSDKが組み込まれていれば、自動的に広告が表示されます。  
-表示する広告枠の設定は、adstirの管理画面のカスタム設定から行うことが出来ます。  
-各社様の管理画面から広告枠をご登録いただき、SDK用パラメータの設定をお願い致します。  
-なお、カスタムネットワークを利用する場合には、個別のアドネットワーク様とご契約いただく必要がございます。  
-
-### カスタムネットワーク用アダプタの組み込み方法
-
-1. 配布パッケージ内の対応ネットワーク様の名称のフォルダを、プロジェクトの任意の箇所にドラッグ&ドロップします。
-1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、カスタムネットワークを利用するすべてのターゲットにチェックを入れます。
-1. `Finish`をクリックします。
-
-### 他社様のSDKの組み込み方法
-
-このステップは、すでに他社様のSDKをご利用の場合には必要ありません。
-
-1. 他社様のSDKを入手し、プロジェクトの任意の箇所にドラッグ&ドロップします。
-プロジェクトへ追加が必要なファイルにつきましては、各社のマニュアルをご覧下さい。
-1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、カスタムネットワークを利用するすべてのターゲットにチェックを入れます。
-1. `Finish`をクリックします。
-
-## ビルド設定の変更
-
-1. プロジェクトファイル設定画面を開きます
-1. 動画広告を組み込むビルドターゲットを選択します
-1. **Build Target**タブを選択します
-1. 画面右側の検索窓に**Other Linker Flags**と入力し、検索します
-1. **Other Linker Flags**欄に、**-ObjC**と設定します  
-提携アドネットワークのSDKを呼び出すためには、この設定が必須となり、設定がされていない場合は、案件切れ扱いとなってしまいます
-1. 組み込む対象の全てのビルドターゲットに、同じ設定を行います  
-もしくは、この設定はプロジェクト単位で設定することも可能です
-
-## 依存Framework/Libraryの追加
-
-名前|ステータス
-----|----
-CoreMotion.framework\*|Required
-CoreGraphics.framework|Required
-MediaPlayer.framework|Required
-MessageUI.framework|Required
-Social.framework|Required
-StoreKit.framework|Required
-libz1.2.5.tbd|Required
-WebKit.framework|Optional
-ImageIO.framework|Required
-libc++.tbd|Required
-UIKit.framework|Required
-libsqlite3.tbd|Required
-CoreLocation.framework\*|Required
-
-\* CoreMotion.frameworkはTapJoyを利用する際に設定してください。 
-\* CoreLocation.frameworkはMobvistaを利用する際に設定してください。 
 
 ### SDKの実装
 #### Swift
