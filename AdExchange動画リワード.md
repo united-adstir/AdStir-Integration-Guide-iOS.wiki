@@ -15,4 +15,4 @@ __提携対応ネットワークを導入する場合は[[こちら|提携対応
 
 ## 広告の設定
 
-詳細は[googleのドキュメント](https://developers.google.com/admob/ios/rewarded-video)をご覧ください。
+詳細は[googleのドキュメント](https://developers.google.com/mobile-ads-sdk/docs/adx/ios/rewarded-video)をご覧ください。
