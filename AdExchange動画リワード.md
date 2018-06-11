@@ -26,7 +26,7 @@ adstir SDKと、対応提携ネットワークを導入後、以下の手順でG
   1. `Finish`をクリックします。
 
 * CocoaPodsを利用して導入していた場合
-  * `pod 'AdStir-Ads-SDK-VideoAdSDKBundled/AdMob-MediationAdapter', :path => 'AdstirAdsSdkiOS-2.12.0rc-VideoAdSDKBundled'` を追加します。
+  * `pod 'AdStir-Ads-SDK-VideoAdSDKBundled/AdMob-MediationAdapter', :path => 'AdstirAdsSdkiOS-x.x.x-VideoAdSDKBundled'` を追加します。
 
 CocoaPodsの例
 ```
@@ -45,7 +45,7 @@ end
 
 ## SDKの実装例
 
-```
+```objc
 // 下記のインポートが必要です
 @import GoogleMobileAds;
 
