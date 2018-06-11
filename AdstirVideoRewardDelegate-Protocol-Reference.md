@@ -123,4 +123,16 @@
 
 ***
 
+# Error code
+## AdstirVideoRewardError
 
+エラーコード|定義|説明
+---|---|---
+15100|AdstirVideoRewardErrorUnknown|Unknownエラー  
+15101|AdstirVideoRewardErrorInternal|Internalエラー(アプリ側へは通知されません)  
+15102|AdstirVideoRewardErrorNoFill|案件切れによる読み込みエラー  
+15103|AdstirVideoRewardErrorFailedToPlayback|広告再生失敗エラー  
+15104|AdstirVideoRewardErrorInvalidSpot|存在しない広告枠への読み込みエラー  
+15105|AdstirVideoRewardErrorDidNotInitialize|初期化未完了時の読み込みエラー
+15106|AdstirVideoRewardErrorMediationAdapterNotFound|メディエーションアダプタの呼び出しエラー(アプリ側へは通知されません)  
+***
