@@ -1,6 +1,6 @@
 ## Supported OS version
 
-iOS 7.0 or later.
+iOS 8.0 or later.
 
 ## Setup
 

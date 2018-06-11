@@ -18,9 +18,11 @@ $ pod init
 
 ## 3. Podfileの編集
 
-任意のエディタでPodfileを開き、下記の様にadstir SDKについての記述を追記します。  
-platformの行は、プロジェクトに応じて適宜設定してください。  
+任意のエディタでPodfileを開き、下記の様にadstir SDKについての記述を追記します。
+platformの行は、プロジェクトに応じて適宜設定してください。
 ※adstirのSDKは、iOS 6.1以降でのみ動作します。
+
+__adstir SDK 2.12.0より全ての広告はiOS 8.0以降に配信されます。__
 
 ```
 platform :ios, '7.0'
@@ -32,10 +34,13 @@ pod 'AdStir-Ads-SDK-VideoAdSDKBundled/<OPTION>', :path => '<PATH>'
 
 |\<OPTION>|説明|
 |:---|:---|
-|AdColony|AdColonyに関連するライブラリがプロジェクトに組み込まれます|
 |AppLovin|AppLovinに関連するライブラリがプロジェクトに組み込まれます|
+|AdCorsa|AdCorsaに関連するライブラリがプロジェクトに組み込まれます|
+|CAReward|CARewardに関連するライブラリがプロジェクトに組み込まれます|
 |Maio|Maioに関連するライブラリがプロジェクトに組み込まれます|
-|SmaAD|SmaADに関連するライブラリがプロジェクトに組み込まれます|
+|Mobvista|Mobvistaに関連するライブラリがプロジェクトに組み込まれます|
+|MoPub|MoPubに関連するライブラリがプロジェクトに組み込まれます|
+|Nend|Nendに関連するライブラリがプロジェクトに組み込まれます|
 |UnityAds|UnityAdsに関連するライブラリがプロジェクトに組み込まれます|
 |Vungle|Vungleに関連するライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
 |TapJoy|TapJoyに関連するライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
@@ -45,13 +50,11 @@ pod 'AdStir-Ads-SDK-VideoAdSDKBundled/<OPTION>', :path => '<PATH>'
 |AdMob-MediationAdapter|[AdExchangeインタースティシャル広告](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/AdExchange%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5)を使用する際に指定してください|
 |All|全てのライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
 
-
-<!-- |Nend|Nendに関連するライブラリがプロジェクトに組み込まれます<br>[フルスクリーン広告のカスタムネットワーク](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E3%83%95%E3%83%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E5%BA%83%E5%91%8A%E3%81%AE%E5%B0%8E%E5%85%A5#%E6%A1%88%E4%BB%B6%E5%88%87%E3%82%8C%E6%99%82%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A1%A8%E7%A4%BA%E6%A9%9F%E8%83%BD)にNendを設定した際に指定してください<br>このオプションを指定する際はplatformに7.0以上を指定してください| -->
 * Podfile(動画リワード広告を使用する場合の例)
 ```ruby
 # Uncomment the next line to define a global platform for your project
 platform :ios, "7.0"
-pod 'AdStir-Ads-SDK-VideoAdSDKBundled/All-Incentivized', :path => 'AdstirAdsSdkiOS-2.7.3-VideoAdSDKBundled'
+pod 'AdStir-Ads-SDK-VideoAdSDKBundled/All-Incentivized', :path => 'AdstirAdsSdkiOS-2.12.0-VideoAdSDKBundled'
 
 target 'projectname' do
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
@@ -80,5 +83,3 @@ $ pod update
 
 新規でPodfileを作成した場合には、同じディレクトリに**プロジェクト名.xcworkspace**というファイルが作成されますので、そのファイルを開いてアプリケーションの開発を行います。  
 既存のPodfileに追記した場合は、引き続き同じワークスペースで開発を進めてください。
-
-

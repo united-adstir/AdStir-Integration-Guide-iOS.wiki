@@ -49,13 +49,13 @@ end
 
 ## Import SDKs
 
-Install AdStir Ads
+Install adstir Ads
 
 ```bash
 $ pod install
 ```
 
-Update AdStir Ads
+Update adstir Ads
 
 ```bash
 $ pod update

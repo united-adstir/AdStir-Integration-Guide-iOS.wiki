@@ -1,16 +1,20 @@
 ## 対応OS
+
 iOS 8.0以降
 
 ## SDKの準備
+
 バンドル版の入手は、担当または[お問い合わせフォーム](https://ja.ad-stir.com/contact "お問い合わせフォーム")よりご連絡ください。
 
 ## プロジェクトへのSDKの追加
+
 1. `AmazonAds.framework`、`libAdstirAdsMediationAdapter-Amazon.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
 1. `Copy items if needed`にチェックを入れます。
 1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
 1. `Finish`をクリックします。
 
 ### v2.7.1以前のSDKをご利用の場合
+
 Xcode 7以降で、v2.7.1以前のSDKをご利用の場合は、下記の手順を実施します。
 - [[ATSの無効化(非推奨)|App Transport Security(ATS)への対応#ats%E3%81%AE%E7%84%A1%E5%8A%B9%E5%8C%96%E9%9D%9E%E6%8E%A8%E5%A5%A8]]
 
@@ -40,6 +44,7 @@ JavaScriptCore.framework|Required
 `CoreLocation.framework`を追加しても、エンドユーザー様に無断で位置情報を取得することはございません。
 
 ## Info.plistの変更
+
 EventKit.frameworkをリンクする場合、XCode8以降でビルドしたアプリを申請する際に、`Info.plistにPrivacy - Calendars Usage Description(NSCalendarsUsageDescription)`キーを追加し、使用理由を説明する必要があります。  
 Amazonモバイル広告を利用される場合はInfo.plistに下記の記述をお願いいたします。
 ```xml

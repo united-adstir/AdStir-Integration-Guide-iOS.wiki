@@ -1,10 +1,14 @@
 ## 対応OS
-iOS 7.0以降
+
+adstir SDK 2.12.0以降をお使いの場合はiOS 8.0以上の端末に配信されます。
+adstir SDK 2.12.0未満をお使いの場合はiOS 7.0以上の端末に配信されます。
 
 ## SDKの準備
+
 バンドル版の入手は、担当または[お問い合わせフォーム](https://ja.ad-stir.com/contact "お問い合わせフォーム")よりご連絡ください。
 
 ## プロジェクトへのSDKの追加
+
 1. `libAdstirAdsMediationAdapter-Zucks.a`、`ZucksAdNetworkSDK.framework`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
 1. `Copy items if needed`にチェックを入れます。
 1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
