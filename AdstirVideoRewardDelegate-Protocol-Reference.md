@@ -28,7 +28,8 @@
 ***
 
 ## -adstirVideoReward:didFailToLoadWithError:
-動画の再生準備に失敗した際に呼び出されます。
+動画の再生準備に失敗した際に呼び出されます。  
+エラーコードについては[[こちら|AdstirVideoRewardDelegate-Protocol-Reference#adstirvideorewarderror]]をご覧ください。
 
 ```objc
 - (void)adstirVideoReward:(AdstirVideoReward *)videoReward didFailToLoadWithError:(NSError *)error;
@@ -56,7 +57,8 @@
 ***
 
 ## -adstirVideoReward:didFailToPlaybackWithError:
-動画の再生に失敗した際に呼び出されます。
+動画の再生に失敗した際に呼び出されます。  
+エラーコードについては[[こちら|AdstirVideoRewardDelegate-Protocol-Reference#adstirvideorewarderror]]をご覧ください。
 
 ```objc
 - (void)adstirVideoReward:(AdstirVideoReward *)videoReward didFailToPlaybackWithError:(NSError *)error;
