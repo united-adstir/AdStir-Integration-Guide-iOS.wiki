@@ -13,6 +13,53 @@ iOS 8.0以上
 [[初期設定|初期設定]]をご覧になり、adstir SDKをプロジェクトへ導入してください。
 __対応提携ネットワークを導入する場合は[[こちら|対応提携ネットワークについて#各広告ネットワークの導入]]を参考に対応提携ネットワークを導入してください。__
 
-## 広告の設定
+## SDKの実装例
+
+```
+// 下記のインポートが必要です
+@import GoogleMobileAds;
+
+@interface ViewController () <GADRewardBasedVideoAdDelegate>
+@property(nonatomic, strong) DFPInterstitial *interstitial;
+@end
+
+@implementation ViewController
+
+- (void)viewDidLoad
+{
+    // デリゲートは必要に応じて実装してください
+    // See also: https://developers.google.com/mobile-ads-sdk/docs/adx/ios/api/reference/Protocols/GADRewardBasedVideoAdDelegate
+    [GADRewardBasedVideoAd sharedInstance].delegate = self;
+    // 実際に使用するAd Unit Idは営業担当者から別途お知らせ致します。
+    [[GADRewardBasedVideoAd sharedInstance] loadRequest:[DFPRequest request]
+                                           withAdUnitID:@"xxxxxxxxxxxxxxxxxxxxxxxx"];
+}
+
+#pragma mark GADRewardBasedVideoAdDelegate implementation
+
+- (void)rewardBasedVideoAdDidReceiveAd:(GADRewardBasedVideoAd *)rewardBasedVideoAd {
+    if ([[GADRewardBasedVideoAd sharedInstance] isReady]) {
+        [[GADRewardBasedVideoAd sharedInstance] presentFromRootViewController:self];
+    }
+}
+
+- (void)rewardBasedVideoAdDidOpen:(GADRewardBasedVideoAd *)rewardBasedVideoAd {
+}
+
+- (void)rewardBasedVideoAdDidStartPlaying:(GADRewardBasedVideoAd *)rewardBasedVideoAd {
+}
+
+- (void)rewardBasedVideoAdDidClose:(GADRewardBasedVideoAd *)rewardBasedVideoAd {
+}
+
+- (void)rewardBasedVideoAd:(GADRewardBasedVideoAd *)rewardBasedVideoAd
+}
+
+- (void)rewardBasedVideoAdWillLeaveApplication:(GADRewardBasedVideoAd *)rewardBasedVideoAd {
+}
+
+- (void)rewardBasedVideoAd:(GADRewardBasedVideoAd *)rewardBasedVideoAd {
+}
+```
 
 詳細は[googleのドキュメント](https://developers.google.com/mobile-ads-sdk/docs/adx/ios/rewarded-video)をご覧ください。
