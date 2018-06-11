@@ -10,8 +10,38 @@ iOS 8.0以上
 
 ## 初期設定
 
+### adstir SDKを導入する
+
 [[初期設定|初期設定]]をご覧になり、adstir SDKをプロジェクトへ導入してください。
 __対応提携ネットワークを導入する場合は[[こちら|対応提携ネットワークについて#各広告ネットワークの導入]]を参考に対応提携ネットワークを導入してください。__
+
+### GoogleMobileAdsを導入する
+
+adstir SDKと、対応提携ネットワークを導入後、以下の手順でGoogleMobileAdsを導入します。
+
+* 手動でSDKを導入していた場合
+  1. `GoogleMobileAds.framework`、`libAdMobMediationAdapter-AdstirAds.a`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+  1. `Copy items if needed`にチェックを入れます。
+  1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
+  1. `Finish`をクリックします。
+
+* CocoaPodsを利用して導入していた場合
+  * `pod 'AdStir-Ads-SDK-VideoAdSDKBundled/AdMob-MediationAdapter', :path => 'AdstirAdsSdkiOS-2.12.0rc-VideoAdSDKBundled'` を追加します。
+
+CocoaPodsの例
+```
+# Uncomment the next line to define a global platform for your project
+platform :ios, "8.0"
+pod 'AdStir-Ads-SDK-VideoAdSDKBundled/All-Incentivized', :path => 'AdstirAdsSdkiOS-x.x.x-VideoAdSDKBundled'
+pod 'AdStir-Ads-SDK-VideoAdSDKBundled/AdMob-MediationAdapter', :path => 'AdstirAdsSdkiOS-x.x.x-VideoAdSDKBundled'
+target 'projectname' do
+  # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
+  # use_frameworks!
+
+  # Pods for projectname
+
+end
+```
 
 ## SDKの実装例
 
@@ -20,7 +50,6 @@ __対応提携ネットワークを導入する場合は[[こちら|対応提携
 @import GoogleMobileAds;
 
 @interface ViewController () <GADRewardBasedVideoAdDelegate>
-@property(nonatomic, strong) DFPInterstitial *interstitial;
 @end
 
 @implementation ViewController
