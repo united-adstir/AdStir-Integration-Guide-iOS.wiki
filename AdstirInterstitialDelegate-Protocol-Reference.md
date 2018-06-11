@@ -25,7 +25,8 @@
 ***
 
 ## -adstirInterstitial:didFailToLoadWithError:
-インタースティシャル広告の準備に失敗した際に呼び出されます。
+インタースティシャル広告の準備に失敗した際に呼び出されます。  
+エラーコードについては[[こちら|AdstirInterstitialDelegate-Protocol-Reference#adstirinterstitialerror]]をご覧ください。
 
 ```objc
 - (void)adstirInterstitial:(AdstirInterstitial *)interstitial didFailToLoadWithError:(NSError *)error;
@@ -53,7 +54,8 @@
 ***
 
 ## -adstirInterstitial:didFailToShowWithError:
-インタースティシャル広告の表示に失敗した際に呼び出されます。
+インタースティシャル広告の表示に失敗した際に呼び出されます。  
+エラーコードについては[[こちら|AdstirInterstitialDelegate-Protocol-Reference#adstirinterstitialerror]]をご覧ください。
 
 ```objc
 - (void)adstirInterstitial:(AdstirInterstitial *)interstitial didFailToShowWithError:(NSError *)error;
@@ -81,5 +83,18 @@
 
 ***
 
+# Error code
+## AdstirInterstitialError
+
+エラーコード|定義|説明
+---|---|---
+15000|AdstirInterstitialErrorUnknown|Unknownエラー  
+15001|AdstirInterstitialErrorInternal|Internalエラー(アプリ側へは通知されません)  
+15002|AdstirInterstitialErrorNoFill|案件切れによる読み込みエラー  
+15003|AdstirInterstitialErrorFailedToShow|広告再生失敗エラー  
+15004|AdstirInterstitialErrorInvalidSpot|存在しない広告枠への読み込みエラー  
+15005|AdstirInterstitialErrorDidNotInitialize|初期化未完了時の読み込みエラー
+15006|AdstirInterstitialErrorMediationAdapterNotFound|メディエーションアダプタの呼び出しエラー(アプリ側へは通知されません)  
+***
 
 
