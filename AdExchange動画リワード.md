@@ -96,4 +96,4 @@ end
 }
 ```
 
-詳細は[googleのドキュメント](https://developers.google.com/mobile-ads-sdk/docs/adx/ios/rewarded-video)をご覧ください。
+詳細は[googleのドキュメント](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/rewarded-video)をご覧ください。
