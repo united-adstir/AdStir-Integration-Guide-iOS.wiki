@@ -32,3 +32,4 @@ ImageIO.framework|Required
 SafariServices.framework|Required
 WebKit.framework|Optional
 UIKit.framework|Optional
+libz.tbd|Required

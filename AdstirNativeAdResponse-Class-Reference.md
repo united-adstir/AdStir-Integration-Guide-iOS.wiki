@@ -1,6 +1,7 @@
 ネイティブ広告のレスポンスクラスです。
 
 # Properties
+
 * [[title|AdstirNativeAdResponse-Class-Reference#title]]
 * [[rating|AdstirNativeAdResponse-Class-Reference#rating]]
 * [[cta|AdstirNativeAdResponse-Class-Reference#cta]]
@@ -10,6 +11,7 @@
 ***
 
 ## title
+
 タイトルの文字列を返却します。
 ```objc
 @property (nonatomic, readonly, copy) NSString* title;
@@ -68,8 +70,10 @@ Delegateの詳細は[[こちら|AdstirLoadSmallImageDeledate-Protocol-Reference]
 * [[-getImageAsByte|AdstirNativeAdResponse-Class-Reference#-getimageasbyte]]
 * [[-bindSmallImageToImageView:|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetoimageview]]
 * [[-bindSmallImageToButton:|AdstirNativeAdResponse-Class-Reference#-bindsmallimagetobutton]]
+* [[-bindOptoutImageToButton:|AdstirNativeAdResponse-Class-Reference#-bindOptoutImageToButton]]
 * [[-getSmallImageAsByte|AdstirNativeAdResponse-Class-Reference#-getsmallimageasbyte]]
 * [[-click|AdstirNativeAdResponse-Class-Reference#-click]]
+* [[-clickOptout|AdstirNativeAdResponse-Class-Reference#-clickOptout]]
 * [[-impression|AdstirNativeAdResponse-Class-Reference#-impression]]
 
 ***
@@ -126,6 +130,18 @@ Delegateの詳細は[[こちら|AdstirLoadSmallImageDeledate-Protocol-Reference]
 
 *** 
 
+## -bindOptoutImageToButton:
+iマーク画像をUIButtonに対して設定します。
+```objc
+- (void)bindOptoutImageToButton:(UIButton *)button;
+```
+#### Parameters
+* _button_
+    * iマーク画像を設定するUIButton
+
+*** 
+
+
 ## -getSmallImageAsByte
 アイコン画像のNSDataでの取得を要求します。
 ```objc
@@ -137,6 +153,14 @@ Delegateの詳細は[[こちら|AdstirLoadSmallImageDeledate-Protocol-Reference]
 ## -click
 広告がクリックされた際clickメソッドを必ず呼び出してください。
 このメソッドが呼び出されると、自動的にランディングページに遷移します。
+```objc
+- (void)click;
+```
+
+***
+
+## -clickOptout
+このメソッドが呼び出されると、自動的にオプトアウトページに遷移します。
 ```objc
 - (void)click;
 ```
