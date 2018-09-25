@@ -36,13 +36,11 @@ pod 'AdStir-Ads-SDK-VideoAdSDKBundled/<OPTION>', :path => '<PATH>'
 |:---|:---|
 |AppLovin|AppLovinに関連するライブラリがプロジェクトに組み込まれます|
 |AdCorsa|AdCorsaに関連するライブラリがプロジェクトに組み込まれます|
-|CAReward|CARewardに関連するライブラリがプロジェクトに組み込まれます|
 |Maio|Maioに関連するライブラリがプロジェクトに組み込まれます|
 |Mobvista|Mobvistaに関連するライブラリがプロジェクトに組み込まれます|
 |MoPub|MoPubに関連するライブラリがプロジェクトに組み込まれます|
 |Nend|Nendに関連するライブラリがプロジェクトに組み込まれます|
 |UnityAds|UnityAdsに関連するライブラリがプロジェクトに組み込まれます|
-|Vungle|Vungleに関連するライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
 |TapJoy|TapJoyに関連するライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
 |All-Incentivized|動画リワード広告に関連する全てのライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|
 |All-Interstitial|フルスクリーン広告に関連する全てのライブラリがプロジェクトに組み込まれます<br>このオプションを指定する際はplatformに7.0以上を指定してください|

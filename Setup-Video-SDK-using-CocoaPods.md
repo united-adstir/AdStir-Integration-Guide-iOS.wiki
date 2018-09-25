@@ -25,7 +25,6 @@ pod 'AdStir-Ads-SDK-VideoAdSDKBundled/<OPTION>', :path => '/PATH/TO/SDK/DIRECTOR
 |Maio|Import Maio and required libraries.|
 |SmaAD|Import SmaAD and required libraries.|
 |UnityAds|Import UnityAds and required libraries.|
-|Vungle|Import Vungle and required libraries.<br>This option requires iOS 7.0.|
 |TapJoy|Import TapJoy and required libraries.<br>This option requires iOS 7.0.|
 |IMobile|Import i-mobile and required libraries.|
 |All-Incentivized|Import all incentivized video ad related libraries.<br>This option requires iOS 7.0.|

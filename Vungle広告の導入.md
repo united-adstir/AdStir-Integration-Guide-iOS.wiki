@@ -3,6 +3,8 @@
 adstir SDK 2.12.0以降をお使いの場合はiOS 8.0以上の端末に配信されます。
 adstir SDK 2.12.0未満をお使いの場合はiOS 7.0以上の端末に配信されます。
 
+\* Vungle SDKは2.13.0以降にはバンドルされません。
+
 ## SDKの準備
 
 VungleのSDKは、VideoAdSDKBundledのパッケージに同梱されております。
