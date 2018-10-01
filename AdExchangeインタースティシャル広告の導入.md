@@ -3,7 +3,7 @@
 adstir SDK 2.12.0以降をお使いの場合はiOS 8.0以上の端末に配信されます。
 adstir SDK 2.12.0未満をお使いの場合はiOS 6.1以上の端末に配信されます。(iOS 8.0以上推奨です)
 
-### SDK 2.10.0以降をご利用で、AdExchangeインタースティシャル広告と動画リワード広告を併用している皆さなへ
+### SDK 2.10.0以降をご利用で、AdExchangeインタースティシャル広告と動画リワード広告を併用している皆さまへ
 
 SDK 2.10.0以降の動画リワード広告と、AdExcahngeインタースティシャル広告をアプリ内で併用した場合、広告の再生ができない場合がございます。
 動画リワード広告とAdExcahngeインタースティシャル広告を併用なさる場合は、[こちら](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/DFP%E3%81%AE%E6%9E%A0No%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%96%B9%E6%B3%95)より、Ad Unit IDに紐づくadstirの枠Noを同時に初期化をするようにお願いします。
