@@ -40,6 +40,7 @@ pod 'AdStir-Ads-SDK-VideoAdSDKBundled/<OPTION>', :path => '<PATH>'
 |\<OPTION>|説明|
 |:---|:---|
 |AppLovin|AppLovinに関連するライブラリがプロジェクトに組み込まれます|
+|AdColony|AdColonyに関連するライブラリがプロジェクトに組み込まれます|
 |AdCorsa|AdCorsaに関連するライブラリがプロジェクトに組み込まれます|
 |Maio|Maioに関連するライブラリがプロジェクトに組み込まれます|
 |Mobvista|Mobvistaに関連するライブラリがプロジェクトに組み込まれます|

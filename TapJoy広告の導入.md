@@ -31,7 +31,6 @@ pod 'AdStir-Ads-SDK-VideoAdSDKBundled/TapJoy', :path => 'AdstirAdsSdkiOS-X.X.X-V
 ### 依存Framework/Libraryの追加
 名前|ステータス
 ----|----
-CoreLocation.framework|Required
 MediaPlayer.framework|Required
 CoreMotion.framework|Required
 StoreKit.framework|Required
