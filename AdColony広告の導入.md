@@ -50,3 +50,18 @@ Social.framework|Optional
 StoreKit.framework|Optional
 WatchConnectivity.framework|Optional
 WebKit.framework|Optional
+
+### ATSの設定
+Info.plistに下記の記述を追加します。
+
+```xml
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSAllowsArbitraryLoads</key>
+    <false/>
+    <key>NSAllowsLocalNetworking</key>
+    <true/>
+    <key>NSAllowsArbitraryLoadsInWebContent</key>
+    <true/>
+</dict>
+```
