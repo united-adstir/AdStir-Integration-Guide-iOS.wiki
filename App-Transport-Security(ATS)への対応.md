@@ -82,26 +82,3 @@ v2.5.10以降のAdStir SDKは、設定を変更することでSSL通信を無効
 ```
 
 この設定は、iOS9から強化されたセキュリティを無効にする方法であるため、最終手段としてお使いいただく事をお勧めいたします。
-
-## ローカルネットワーク通信でのATSの無効化
-v2.7.3以降にバンドルされているAdColony SDKはATSに対応していますが、ローカルホストへのhttp通信が必要になります。
-XCode8をご利用の場合、Info.plistに下記の記述をお願いいたします。
-* iOS10以上対応の場合
-```xml
-<key>NSAppTransportSecurity</key>
-<dict>
-    <key>NSAllowsLocalNetworking</key>
-    <true/>
-</dict>
-```
-
-* iOS9以上対応の場合
-```xml
-<key>NSAppTransportSecurity</key>
-<dict>
-    <key>NSAllowsArbitraryLoads</key>
-    <true/>
-    <key>NSAllowsLocalNetworking</key>
-    <true/>
-</dict>
-```
