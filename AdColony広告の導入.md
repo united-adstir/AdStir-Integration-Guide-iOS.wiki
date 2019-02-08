@@ -7,6 +7,8 @@ iOS 8.0以上
 AdColonyのSDKは、VideoAdSDKBundledのパッケージに同梱されております。
 作成された動画枠の`動画SDK (iOS)`より取得いただけます。
 
+**adstir SDK 2.13.4よりAdColonyはXCode10以上でなければbitcodeが利用できません。**
+
 ## CocoaPodsを利用して組み込む場合
 
 CocoaPodsでの導入については[こちら](CocoaPodsを利用した動画SDKの組み込み)をご覧ください。
