@@ -78,6 +78,7 @@ Delegateの詳細は[[こちら|AdstirNativeAdDelegate-Protocol-Reference]]を�
 
 * [[-init|AdstirNativeAd-Class-Reference#-init]]
 * [[-getAd|AdstirNativeAd-Class-Reference#-getad]]
+* [[-denyVideoOnMobileConnt:|AdstirNativeAd-Class-Reference#-denyVideoOnMobileConnt:]]
 
 ***
 
@@ -97,5 +98,15 @@ Delegateの詳細は[[こちら|AdstirNativeAdDelegate-Protocol-Reference]]を�
 ```
 
 *** 
+
+## -denyVideoOnMobileConnt:
+
+モバイル回線を使用している際に動画広告を拒否するかを設定します。
+
+```objc
+- (void)denyVideoOnMobileConnt:(BOOL)enabled;
+```
+
+***
 
 

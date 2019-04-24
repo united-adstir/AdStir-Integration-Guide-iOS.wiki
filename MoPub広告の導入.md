@@ -5,10 +5,20 @@ iOS 8.0以降
 バンドル版の入手は、担当または[お問い合わせフォーム](https://ja.ad-stir.com/contact "お問い合わせフォーム")よりご連絡ください。
 
 ## プロジェクトへのSDKの追加
-1. `libAdstirAdsMediationAdapter-MoPub.a`、`MoPub.bundle`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
-1. `Copy items if needed`にチェックを入れます。
-1. `Add to targets`欄で、AdStir SDKを利用するすべてのターゲットにチェックを入れます。
-1. `Finish`をクリックします。
+
+### v2.13.5以下の場合
+ 1. `libAdstirAdsMediationAdapter-MoPub.a`、`MoPub.bundle`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+ 1. `Copy items if needed`にチェックを入れます。
+ 1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
+ 1. `Finish`をクリックします。
+
+### v2.14.0以上の場合
+ 
+ 1. `libAdstirAdsMediationAdapter-MoPub.a`、`MoPubSDKFramework.framework`を、プロジェクト内の任意の箇所にドラッグ&ドロップします。
+ 1. `Copy items if needed`にチェックを入れます。
+ 1. `Add to targets`欄で、adstir SDKを利用するすべてのターゲットにチェックを入れます。
+ 1. `Finish`をクリックします。
+ 1. GeneralタブのEmbedded Binariesに`MoPubSDKFramework.framework`を追加します。
 
 ## ビルド設定の変更
 
