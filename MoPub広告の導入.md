@@ -20,6 +20,10 @@ iOS 8.0以降
  1. `Finish`をクリックします。
  1. GeneralタブのEmbedded Binariesに`MoPubSDKFramework.framework`を追加します。
 
+ #### シミュレータでMoPubをご利用される場合
+
+ adstir SDKにbundleされているMoPub SDKは [armv7とarm64でビルドされたもの](https://developers.mopub.com/publishers/ios/get-started/#option-4-mopub-sdk-frameworks)がbundleされています。シミュレータを利用される場合は[こちら](https://github.com/mopub/mopub-ios-sdk/releases)からご利用されているadstir SDKにbundleされているMoPubと同じバージョンのmopub-frameworkをダウンロードしていただき、シミュレータ用のMoPubSDKFramework.frameworkに差し替えをお願いします。
+
 ## ビルド設定の変更
 
 1. プロジェクトファイル設定画面を開きます。
