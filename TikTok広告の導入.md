@@ -52,13 +52,7 @@ libresolv.9.tbd|Required
 libc++.tbd|Required
 libz.tbd|Required
 
-### ATSの設定
-Info.plistに下記の記述を追加します。
+## ユーザデータアクセス許可に関する設定
 
-```xml
-<key>NSAppTransportSecurity</key>
-    <dict>
-        <key>NSAllowsArbitraryLoads</key>
-    <true/>
-</dict>
-```
+TikTokでは`CoreLocation.framework`, `CoreMotion.framework`を利用していますので、
+[こちら](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%87%E3%83%BC%E3%82%BF%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E8%A8%B1%E5%8F%AF%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A8%AD%E5%AE%9A)を参考に設定を行ってください。
