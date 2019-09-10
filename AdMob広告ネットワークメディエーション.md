@@ -28,7 +28,10 @@ AdMobに管理画面では以下のように設定します。
 
 #### ネイティブ広告を使用時の注意
 
-adstirのネイティブ広告レスポンスは`GADNativeAppInstallAdLoaderDelegate`でのみ返されます。
+GADAdLoaderを初期化する際に、`adType`パラメータに`kGADAdLoaderAdTypeUnifiedNative`を含めてください。
+
+##### adstir SDK 2.14.2未満をご利用の場合
+adstir SDK 2.14.2未満をご利用の場合は、adstirのネイティブ広告レスポンスは`GADNativeAppInstallAdLoaderDelegate`でのみ返されます。
 GADAdLoaderを初期化する際に、`adType`パラメータに`kGADAdLoaderAdTypeNativeAppInstall`を含めてください。
 
 ### インタースティシャル広告
