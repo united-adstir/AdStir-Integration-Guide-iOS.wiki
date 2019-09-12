@@ -2,6 +2,8 @@
 
 iOS 8.0以上
 
+**Google Mobile Ads SDKは7.28.0以上をご利用ください**
+
 ### AdExchange動画リワード広告と動画リワード広告、インタースティシャル広告を併用している皆さまへ
 
 [こちら](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/DFP%E3%81%AE%E6%9E%A0No%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%96%B9%E6%B3%95)より、Ad Unit IDに紐づくadstirの枠Noを

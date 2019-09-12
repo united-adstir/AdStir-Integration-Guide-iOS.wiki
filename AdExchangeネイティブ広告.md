@@ -2,6 +2,8 @@
 
 iOS 8.0以上
 
+**Google Mobile Ads SDKは7.28.0以上をご利用ください**
+
 ## プロジェクトへのSDKの追加
 
 ### CocoaPodsの利用(推奨)

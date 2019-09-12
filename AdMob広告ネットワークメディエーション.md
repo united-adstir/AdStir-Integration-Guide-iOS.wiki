@@ -3,6 +3,8 @@
 adstir SDK 2.12.0以降をお使いの場合はiOS 8.0以上の端末に配信されます。
 adstir SDK 2.12.0未満をお使いの場合はiOS 6.0以上の端末に配信されます。
 
+**Google Mobile Ads SDKは7.28.0以上をご利用ください**
+
 ## 初期設定
 
 [初期設定](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/wiki/%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)に従って、設定してください。
