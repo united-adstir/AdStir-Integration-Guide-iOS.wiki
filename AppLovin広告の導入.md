@@ -1,7 +1,7 @@
 ## 対応OS
 
-adstir SDK 2.12.0以降をお使いの場合はiOS 8.0以上の端末に配信されます。
-adstir SDK 2.12.0未満をお使いの場合はiOS 7.0以上の端末に配信されます。
+adstir SDK 2.14.4以降をお使いの場合はiOS 10.0以上の端末に配信されます。
+adstir SDK 2.14.4未満をお使いの場合はiOS 8.0以上の端末に配信されます。
 
 ## SDKの準備
 
@@ -34,3 +34,4 @@ CoreGraphics.framework|Required
 CoreMedia.framework|Required
 StoreKit.framework|Required
 SystemConfiguration.framework|Required
+libz.tbd|Required
